@@ -29595,7 +29595,28 @@
       "transliteration": "Wǒ de tùzi zài wū lǐ bèng lái bèng qù.",
       "category": "Animals",
       "generated_at": "2026-11-28T11:01:40.500775"
+    },
+    {
+      "english": "Where can I try this on?",
+      "chinese": "我能在哪里试这件吗？",
+      "transliteration": "Wǒ néng zài nǎ lǐ shì zhè jiàn ma?",
+      "category": "Shopping",
+      "generated_at": "2026-11-28T18:01:23.259575"
+    },
+    {
+      "english": "How much is this, please?",
+      "chinese": "这个多少钱？",
+      "transliteration": "Zhè ge duō shǎo qián?",
+      "category": "Shopping",
+      "generated_at": "2026-11-28T18:01:23.259587"
+    },
+    {
+      "english": "Do you have it in black?",
+      "chinese": "你们有黑色的吗？",
+      "transliteration": "Nǐ men yǒu hēi sè de ma?",
+      "category": "Shopping",
+      "generated_at": "2026-11-28T18:01:23.259589"
     }
   ],
-  "last_updated": "2026-11-28T11:01:40.500776"
+  "last_updated": "2026-11-28T18:01:23.259592"
 }
