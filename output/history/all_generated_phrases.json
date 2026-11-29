@@ -29616,7 +29616,28 @@
       "transliteration": "Nǐ men yǒu hēi sè de ma?",
       "category": "Shopping",
       "generated_at": "2026-11-28T18:01:23.259589"
+    },
+    {
+      "english": "Happy New Year, have a great one!",
+      "chinese": "新年快乐，祝你万事顺利！",
+      "transliteration": "Xīn nián kuài lè, zhù nǐ wàn shì shùn lì!",
+      "category": "Holidays",
+      "generated_at": "2026-11-29T02:47:42.078950"
+    },
+    {
+      "english": "Merry Christmas, see you soon!",
+      "chinese": "圣诞快乐，咱们很快见！",
+      "transliteration": "Shèng dàn kuài lè, zán men hěn kuài jiàn!",
+      "category": "Holidays",
+      "generated_at": "2026-11-29T02:47:42.078968"
+    },
+    {
+      "english": "Happy Valentine’s Day, love you!",
+      "chinese": "情人节快乐，我爱你！",
+      "transliteration": "Qíng rén jié kuài lè, wǒ ài nǐ!",
+      "category": "Holidays",
+      "generated_at": "2026-11-29T02:47:42.078970"
     }
   ],
-  "last_updated": "2026-11-28T18:01:23.259592"
+  "last_updated": "2026-11-29T02:47:42.078972"
 }
