@@ -29658,7 +29658,28 @@
       "transliteration": "Hóngsè chuān zài nǐ shēnshang hěn xiǎnyǎn",
       "category": "Colors",
       "generated_at": "2026-11-29T11:09:44.054237"
+    },
+    {
+      "english": "I feel happy today.",
+      "chinese": "我今天很开心。",
+      "transliteration": "Wǒ jīntiān hěn kāixīn",
+      "category": "Feelings",
+      "generated_at": "2026-11-29T18:36:22.167776"
+    },
+    {
+      "english": "I'm a bit nervous right now.",
+      "chinese": "我现在有点紧张。",
+      "transliteration": "Wǒ xiànzài yǒudiǎn jǐnzhāng",
+      "category": "Feelings",
+      "generated_at": "2026-11-29T18:36:22.167787"
+    },
+    {
+      "english": "I feel relieved at last.",
+      "chinese": "我终于松了一口气。",
+      "transliteration": "Wǒ zhōngyú sōng le yì kǒu qì",
+      "category": "Feelings",
+      "generated_at": "2026-11-29T18:36:22.167789"
     }
   ],
-  "last_updated": "2026-11-29T11:09:44.054239"
+  "last_updated": "2026-11-29T18:36:22.167791"
 }
