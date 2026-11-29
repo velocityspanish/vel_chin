@@ -29637,7 +29637,28 @@
       "transliteration": "Qíng rén jié kuài lè, wǒ ài nǐ!",
       "category": "Holidays",
       "generated_at": "2026-11-29T02:47:42.078970"
+    },
+    {
+      "english": "That blue is so pretty, wow.",
+      "chinese": "那蓝色真好看，哇。",
+      "transliteration": "Nà lánsè zhēn hǎokàn, wɑ",
+      "category": "Colors",
+      "generated_at": "2026-11-29T11:09:44.054220"
+    },
+    {
+      "english": "I like this green, it feels fresh.",
+      "chinese": "我喜欢这个绿色，真清爽。",
+      "transliteration": "Wǒ xǐhuān zhège lǜsè, zhēn qīngshuǎng",
+      "category": "Colors",
+      "generated_at": "2026-11-29T11:09:44.054234"
+    },
+    {
+      "english": "Red looks bold on you.",
+      "chinese": "红色穿在你身上很显眼。",
+      "transliteration": "Hóngsè chuān zài nǐ shēnshang hěn xiǎnyǎn",
+      "category": "Colors",
+      "generated_at": "2026-11-29T11:09:44.054237"
     }
   ],
-  "last_updated": "2026-11-29T02:47:42.078972"
+  "last_updated": "2026-11-29T11:09:44.054239"
 }
