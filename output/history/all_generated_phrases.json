@@ -29763,7 +29763,28 @@
       "transliteration": "Wǒ kěyǐ hē diǎn shuǐ ma?",
       "category": "Food",
       "generated_at": "2026-12-01T10:24:31.475020"
+    },
+    {
+      "english": "Hi there, how’s it going?",
+      "chinese": "你好呀, 最近怎么样?",
+      "transliteration": "Nǐ hǎo ya, zuìjìn zěnme yàng?",
+      "category": "Greetings",
+      "generated_at": "2026-12-01T20:04:33.798731"
+    },
+    {
+      "english": "Hello! Nice to meet you.",
+      "chinese": "你好, 很高兴认识你。",
+      "transliteration": "Nǐ hǎo, hěn gāo xìng rènshi nǐ.",
+      "category": "Greetings",
+      "generated_at": "2026-12-01T20:04:33.798744"
+    },
+    {
+      "english": "Good morning, have a great day!",
+      "chinese": "早上好, 祝你今天顺利!",
+      "transliteration": "Zǎo shang hǎo, zhù nǐ jīntiān shùnlì!",
+      "category": "Greetings",
+      "generated_at": "2026-12-01T20:04:33.798746"
     }
   ],
-  "last_updated": "2026-12-01T10:24:31.475022"
+  "last_updated": "2026-12-01T20:04:33.798748"
 }
