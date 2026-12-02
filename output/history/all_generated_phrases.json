@@ -29805,7 +29805,28 @@
       "transliteration": "Wǒ shí fēn zhōng hòu dào.",
       "category": "Time",
       "generated_at": "2026-12-02T07:41:06.829181"
+    },
+    {
+      "english": "Turn left at the next corner.",
+      "chinese": "下个路口左转。",
+      "transliteration": "Xià gè lù kǒu zuǒ zhuǎn",
+      "category": "Directions",
+      "generated_at": "2026-12-02T17:15:44.070986"
+    },
+    {
+      "english": "Go straight, then turn right.",
+      "chinese": "一直走，再右转。",
+      "transliteration": "Yì zhí zǒu, zài yòu zhuǎn",
+      "category": "Directions",
+      "generated_at": "2026-12-02T17:15:44.071001"
+    },
+    {
+      "english": "Keep going until you see it.",
+      "chinese": "一直走，直到看到为止。",
+      "transliteration": "Yì zhí zǒu, zhí dào kàn dào wéi zhǐ",
+      "category": "Directions",
+      "generated_at": "2026-12-02T17:15:44.071002"
     }
   ],
-  "last_updated": "2026-12-02T07:41:06.829184"
+  "last_updated": "2026-12-02T17:15:44.071005"
 }
