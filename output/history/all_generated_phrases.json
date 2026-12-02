@@ -29784,7 +29784,28 @@
       "transliteration": "Zǎo shang hǎo, zhù nǐ jīntiān shùnlì!",
       "category": "Greetings",
       "generated_at": "2026-12-01T20:04:33.798746"
+    },
+    {
+      "english": "It’s getting late, let’s go.",
+      "chinese": "天晚了，我们走吧。",
+      "transliteration": "Tiān wǎn le, wǒmen zǒu ba.",
+      "category": "Time",
+      "generated_at": "2026-12-02T07:41:06.829165"
+    },
+    {
+      "english": "What time is it right now?",
+      "chinese": "现在几点了？",
+      "transliteration": "Xiànzài jǐ diǎn le?",
+      "category": "Time",
+      "generated_at": "2026-12-02T07:41:06.829180"
+    },
+    {
+      "english": "I’ll be there in ten minutes.",
+      "chinese": "我十分钟后到。",
+      "transliteration": "Wǒ shí fēn zhōng hòu dào.",
+      "category": "Time",
+      "generated_at": "2026-12-02T07:41:06.829181"
     }
   ],
-  "last_updated": "2026-12-01T20:04:33.798748"
+  "last_updated": "2026-12-02T07:41:06.829184"
 }
