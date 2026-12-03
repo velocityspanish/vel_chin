@@ -29847,7 +29847,28 @@
       "transliteration": "Hǎo xiāo xi, nǐ wánquán tīng dǒng le.",
       "category": "Joy",
       "generated_at": "2026-12-03T01:13:57.620707"
+    },
+    {
+      "english": "I’m looking for this address.",
+      "chinese": "我在找这个地址。",
+      "transliteration": "Wǒ zài zhǎo zhè ge dì zhǐ.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-03T12:23:39.813460"
+    },
+    {
+      "english": "Is there a nearby subway station?",
+      "chinese": "附近有地铁站吗？",
+      "transliteration": "Fù jìn yǒu dì tiě zhàn ma?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-03T12:23:39.813475"
+    },
+    {
+      "english": "I’d like to order something, please.",
+      "chinese": "我想点菜，麻烦了。",
+      "transliteration": "Wǒ xiǎng diǎn cài, má fan le.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-03T12:23:39.813477"
     }
   ],
-  "last_updated": "2026-12-03T01:13:57.620710"
+  "last_updated": "2026-12-03T12:23:39.813480"
 }
