@@ -29868,7 +29868,28 @@
       "transliteration": "Wǒ xiǎng diǎn cài, má fan le.",
       "category": "Common Expressions",
       "generated_at": "2026-12-03T12:23:39.813477"
+    },
+    {
+      "english": "I fall for you, little by little.",
+      "chinese": "我一点点爱上你。",
+      "transliteration": "Wǒ yì diǎn diǎn ài shàng nǐ",
+      "category": "Love",
+      "generated_at": "2026-12-03T21:21:18.615420"
+    },
+    {
+      "english": "Let me hold you, just tonight.",
+      "chinese": "今晚让我抱抱你。",
+      "transliteration": "Jīn wǎn ràng wǒ bào bao nǐ",
+      "category": "Love",
+      "generated_at": "2026-12-03T21:21:18.615433"
+    },
+    {
+      "english": "Your smile feels like home to me.",
+      "chinese": "你的笑让我觉得安心。",
+      "transliteration": "Nǐ de xiào ràng wǒ jué de ān xīn",
+      "category": "Love",
+      "generated_at": "2026-12-03T21:21:18.615435"
     }
   ],
-  "last_updated": "2026-12-03T12:23:39.813480"
+  "last_updated": "2026-12-03T21:21:18.615437"
 }
