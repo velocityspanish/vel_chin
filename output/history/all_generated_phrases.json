@@ -29889,7 +29889,28 @@
       "transliteration": "Nǐ de xiào ràng wǒ jué de ān xīn",
       "category": "Love",
       "generated_at": "2026-12-03T21:21:18.615435"
+    },
+    {
+      "english": "Can you write it down, please?",
+      "chinese": "你能写下来吗？",
+      "transliteration": "Nǐ néng xiě xià lái ma?",
+      "category": "Purpose",
+      "generated_at": "2026-12-04T03:41:46.452036"
+    },
+    {
+      "english": "I want to try this, please.",
+      "chinese": "我想试试这个。",
+      "transliteration": "Wǒ xiǎng shì shì zhè ge.",
+      "category": "Purpose",
+      "generated_at": "2026-12-04T03:41:46.452048"
+    },
+    {
+      "english": "Where is the restroom, please?",
+      "chinese": "洗手间在哪里？",
+      "transliteration": "Xǐ shǒu jiān zài nǎ lǐ?",
+      "category": "Purpose",
+      "generated_at": "2026-12-04T03:41:46.452050"
     }
   ],
-  "last_updated": "2026-12-03T21:21:18.615437"
+  "last_updated": "2026-12-04T03:41:46.452052"
 }
