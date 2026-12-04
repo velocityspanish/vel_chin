@@ -29910,7 +29910,28 @@
       "transliteration": "Xǐ shǒu jiān zài nǎ lǐ?",
       "category": "Purpose",
       "generated_at": "2026-12-04T03:41:46.452050"
+    },
+    {
+      "english": "Great work today, keep going.",
+      "chinese": "今天真棒，继续加油。",
+      "transliteration": "Jīn tiān zhēn bàng, jì xù jiā yóu",
+      "category": "Positive Life",
+      "generated_at": "2026-12-04T10:56:07.774900"
+    },
+    {
+      "english": "I’m proud of you, don’t rush.",
+      "chinese": "我为你骄傲，别着急。",
+      "transliteration": "Wǒ wèi nǐ jiāo ào, bié zháo jí",
+      "category": "Positive Life",
+      "generated_at": "2026-12-04T10:56:07.774913"
+    },
+    {
+      "english": "Take a breath, then answer confidently.",
+      "chinese": "先深呼吸，再自信回答。",
+      "transliteration": "Xiān shēn hū xī, zài zì xìn huí dá",
+      "category": "Positive Life",
+      "generated_at": "2026-12-04T10:56:07.774915"
     }
   ],
-  "last_updated": "2026-12-04T03:41:46.452052"
+  "last_updated": "2026-12-04T10:56:07.774917"
 }
