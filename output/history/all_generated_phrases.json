@@ -29931,7 +29931,28 @@
       "transliteration": "Xiān shēn hū xī, zài zì xìn huí dá",
       "category": "Positive Life",
       "generated_at": "2026-12-04T10:56:07.774915"
+    },
+    {
+      "english": "It’s okay, take a breath first.",
+      "chinese": "没事，先深呼吸再说。",
+      "transliteration": "Méi shì, xiān shēn hū xī zài shuō",
+      "category": "Confidence",
+      "generated_at": "2026-12-04T18:56:51.817338"
+    },
+    {
+      "english": "Relax, you can say it again.",
+      "chinese": "别紧张，你可以再说一次。",
+      "transliteration": "Bié jǐn zhāng, nǐ kě yǐ zài shuō yí cì",
+      "category": "Confidence",
+      "generated_at": "2026-12-04T18:56:51.817353"
+    },
+    {
+      "english": "I’m confident, I’ll try my best.",
+      "chinese": "我很有信心，我会尽力。",
+      "transliteration": "Wǒ hěn yǒu xìn xīn, wǒ huì jìn lì",
+      "category": "Confidence",
+      "generated_at": "2026-12-04T18:56:51.817355"
     }
   ],
-  "last_updated": "2026-12-04T10:56:07.774917"
+  "last_updated": "2026-12-04T18:56:51.817357"
 }
