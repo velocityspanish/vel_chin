@@ -29973,7 +29973,28 @@
       "transliteration": "Bié yìngchēng, jǐnzhāng yě méi guānxi",
       "category": "Inner Peace",
       "generated_at": "2026-12-05T03:20:57.977341"
+    },
+    {
+      "english": "Please, take your time, no rush.",
+      "chinese": "请慢点儿，别着急。",
+      "transliteration": "Qǐng màn diǎn, bié zháo jí",
+      "category": "Kindness",
+      "generated_at": "2026-12-05T11:17:56.390963"
+    },
+    {
+      "english": "I’ve got you, let me help.",
+      "chinese": "我来帮你一把。",
+      "transliteration": "Wǒ lái bāng nǐ yí bǎ",
+      "category": "Kindness",
+      "generated_at": "2026-12-05T11:17:56.390979"
+    },
+    {
+      "english": "You’re welcome, glad it helped.",
+      "chinese": "不客气，能帮上忙就好。",
+      "transliteration": "Bù kè qì, néng bāng shàng máng jiù hǎo",
+      "category": "Kindness",
+      "generated_at": "2026-12-05T11:17:56.390981"
     }
   ],
-  "last_updated": "2026-12-05T03:20:57.977343"
+  "last_updated": "2026-12-05T11:17:56.390983"
 }
