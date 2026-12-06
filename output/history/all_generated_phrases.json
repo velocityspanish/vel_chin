@@ -30057,7 +30057,28 @@
       "transliteration": "Xiān tíng yíxià, zài bǎ yìsi shuō qīng",
       "category": "Motivation",
       "generated_at": "2026-12-06T11:03:50.013986"
+    },
+    {
+      "english": "Excuse me, where is the restroom?",
+      "chinese": "不好意思, 洗手间在哪儿？",
+      "transliteration": "Bù hǎo yìsi, xǐshǒujiān zài nǎr?",
+      "category": "Culture",
+      "generated_at": "2026-12-06T18:37:09.312381"
+    },
+    {
+      "english": "I’d like a table for two.",
+      "chinese": "我想订一张两个人的桌子。",
+      "transliteration": "Wǒ xiǎng dìng yì zhāng liǎng gè rén de zhuōzi.",
+      "category": "Culture",
+      "generated_at": "2026-12-06T18:37:09.312392"
+    },
+    {
+      "english": "Is this spicy, or not?",
+      "chinese": "这个辣吗, 还是不辣？",
+      "transliteration": "Zhège là ma, háishì bù là?",
+      "category": "Culture",
+      "generated_at": "2026-12-06T18:37:09.312394"
     }
   ],
-  "last_updated": "2026-12-06T11:03:50.013988"
+  "last_updated": "2026-12-06T18:37:09.312396"
 }
