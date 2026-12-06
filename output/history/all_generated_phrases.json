@@ -30015,7 +30015,28 @@
       "transliteration": "Xiān huídá, zài qù chá jùtǐ xìjié",
       "category": "Success",
       "generated_at": "2026-12-05T18:41:26.030730"
+    },
+    {
+      "english": "Turn on your Wi‑Fi now.",
+      "chinese": "把你的Wi‑Fi打开吧。",
+      "transliteration": "Bǎ nǐ de Wi‑Fi dǎkāi ba",
+      "category": "Technology",
+      "generated_at": "2026-12-06T02:58:24.754742"
+    },
+    {
+      "english": "My phone is out of battery.",
+      "chinese": "我手机没电了。",
+      "transliteration": "Wǒ shǒujī méi diǎn le",
+      "category": "Technology",
+      "generated_at": "2026-12-06T02:58:24.754755"
+    },
+    {
+      "english": "Where’s the charging cable?",
+      "chinese": "充电线在哪儿？",
+      "transliteration": "Chōngdiàn xiàn zài nǎr",
+      "category": "Technology",
+      "generated_at": "2026-12-06T02:58:24.754756"
     }
   ],
-  "last_updated": "2026-12-05T18:41:26.030732"
+  "last_updated": "2026-12-06T02:58:24.754759"
 }
