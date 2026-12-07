@@ -30120,7 +30120,28 @@
       "transliteration": "Wǒ lā shāng le bèi bù jī ròu.",
       "category": "Body Parts",
       "generated_at": "2026-12-07T12:17:53.617693"
+    },
+    {
+      "english": "How much is this altogether?",
+      "chinese": "一共多少钱？",
+      "transliteration": "Yí gòng duō shǎo?",
+      "category": "Numbers",
+      "generated_at": "2026-12-07T23:40:44.032121"
+    },
+    {
+      "english": "I want one more, please.",
+      "chinese": "我还要一个。",
+      "transliteration": "Wǒ hái yào yí gè.",
+      "category": "Numbers",
+      "generated_at": "2026-12-07T23:40:44.032133"
+    },
+    {
+      "english": "Just two, that's enough.",
+      "chinese": "就要两个，够了。",
+      "transliteration": "Jiù yào liǎng gè, gòu le.",
+      "category": "Numbers",
+      "generated_at": "2026-12-07T23:40:44.032135"
     }
   ],
-  "last_updated": "2026-12-07T12:17:53.617695"
+  "last_updated": "2026-12-07T23:40:44.032137"
 }
