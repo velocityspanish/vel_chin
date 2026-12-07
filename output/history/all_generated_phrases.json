@@ -30099,7 +30099,28 @@
       "transliteration": "Bówùguǎn jǐ diǎn guān mén",
       "category": "Travel",
       "generated_at": "2026-12-07T03:00:55.583231"
+    },
+    {
+      "english": "Where is your shoulder pain?",
+      "chinese": "你的肩膀疼在哪儿？",
+      "transliteration": "Nǐ de jiān bǎng téng zài nǎ er?",
+      "category": "Body Parts",
+      "generated_at": "2026-12-07T12:17:53.617680"
+    },
+    {
+      "english": "My stomach hurts a lot.",
+      "chinese": "我肚子疼得厉害。",
+      "transliteration": "Wǒ dùzi téng de lì hai.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-07T12:17:53.617691"
+    },
+    {
+      "english": "I pulled my back muscles.",
+      "chinese": "我拉伤了背部肌肉。",
+      "transliteration": "Wǒ lā shāng le bèi bù jī ròu.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-07T12:17:53.617693"
     }
   ],
-  "last_updated": "2026-12-07T03:00:55.583233"
+  "last_updated": "2026-12-07T12:17:53.617695"
 }
