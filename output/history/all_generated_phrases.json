@@ -30162,7 +30162,28 @@
       "transliteration": "Nǐ shuō chū lái, shèng xià wǒ lái.",
       "category": "Courage",
       "generated_at": "2026-12-08T07:25:54.815532"
+    },
+    {
+      "english": "No hard feelings, I’ll move on.",
+      "chinese": "别记仇了，我继续往前走。",
+      "transliteration": "Bié jì chóu le, wǒ jì xù wǎng qián zǒu",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-08T13:51:42.393579"
+    },
+    {
+      "english": "I’m sorry, let’s reset our vibe.",
+      "chinese": "对不起，我们重新开始吧。",
+      "transliteration": "Duì bu qǐ, wǒ men chóngxīn kāi shǐ ba",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-08T13:51:42.393592"
+    },
+    {
+      "english": "I can forgive you, really, it’s okay.",
+      "chinese": "我愿意原谅你，真的，没关系。",
+      "transliteration": "Wǒ yuàn yì yuán liàng nǐ, zhēn de, méi guān xì",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-08T13:51:42.393593"
     }
   ],
-  "last_updated": "2026-12-08T07:25:54.815534"
+  "last_updated": "2026-12-08T13:51:42.393595"
 }
