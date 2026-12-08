@@ -30141,7 +30141,28 @@
       "transliteration": "Jiù yào liǎng gè, gòu le.",
       "category": "Numbers",
       "generated_at": "2026-12-07T23:40:44.032135"
+    },
+    {
+      "english": "Make the first move, then breathe.",
+      "chinese": "先迈出一步, 再深呼吸。",
+      "transliteration": "Xiān mài chū yī bù, zài shēn hū xī.",
+      "category": "Courage",
+      "generated_at": "2026-12-08T07:25:54.815512"
+    },
+    {
+      "english": "Even if it’s wrong, keep going.",
+      "chinese": "就算说错, 也继续说。",
+      "transliteration": "Jiù suàn shuō cuò, yě jì xù shuō.",
+      "category": "Courage",
+      "generated_at": "2026-12-08T07:25:54.815530"
+    },
+    {
+      "english": "Speak up, I’ll handle the rest.",
+      "chinese": "你说出来, 剩下我来。",
+      "transliteration": "Nǐ shuō chū lái, shèng xià wǒ lái.",
+      "category": "Courage",
+      "generated_at": "2026-12-08T07:25:54.815532"
     }
   ],
-  "last_updated": "2026-12-07T23:40:44.032137"
+  "last_updated": "2026-12-08T07:25:54.815534"
 }
