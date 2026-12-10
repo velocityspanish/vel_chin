@@ -30288,7 +30288,28 @@
       "transliteration": "Děng nǐ máng wán wǒmen zài liáo liáo",
       "category": "Friendship",
       "generated_at": "2026-12-10T10:10:38.128477"
+    },
+    {
+      "english": "The sky looks so clear today.",
+      "chinese": "今天的天空真清澈。",
+      "transliteration": "Jīntiān de tiānkōng zhēn qīngchè",
+      "category": "Nature",
+      "generated_at": "2026-12-10T17:25:46.645781"
+    },
+    {
+      "english": "Listen, the birds are singing.",
+      "chinese": "听啊，鸟儿在唱歌。",
+      "transliteration": "Tīng a, niǎo ér zài chànggē",
+      "category": "Nature",
+      "generated_at": "2026-12-10T17:25:46.645800"
+    },
+    {
+      "english": "It’s starting to rain a little.",
+      "chinese": "要下点雨了。",
+      "transliteration": "Yào xià diǎn yǔ le",
+      "category": "Nature",
+      "generated_at": "2026-12-10T17:25:46.645801"
     }
   ],
-  "last_updated": "2026-12-10T10:10:38.128480"
+  "last_updated": "2026-12-10T17:25:46.645803"
 }
