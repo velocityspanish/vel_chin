@@ -30351,7 +30351,28 @@
       "transliteration": "Xiān shuō yí jù qīngchu de huà jiù xíng.",
       "category": "Hope",
       "generated_at": "2026-12-11T11:24:43.594808"
+    },
+    {
+      "english": "Sorry, I’m late again.",
+      "chinese": "对不起, 我又迟到了。",
+      "transliteration": "Duì bu qǐ, wǒ yòu chí dào le.",
+      "category": "Work",
+      "generated_at": "2026-12-11T19:21:28.137476"
+    },
+    {
+      "english": "Can you say that again, please?",
+      "chinese": "你能再说一遍吗?",
+      "transliteration": "Nǐ néng zài shuō yí biàn ma?",
+      "category": "Work",
+      "generated_at": "2026-12-11T19:21:28.137489"
+    },
+    {
+      "english": "No worries, take your time.",
+      "chinese": "没关系, 慢慢来。",
+      "transliteration": "Méi guān xi, màn man lái.",
+      "category": "Work",
+      "generated_at": "2026-12-11T19:21:28.137491"
     }
   ],
-  "last_updated": "2026-12-11T11:24:43.594809"
+  "last_updated": "2026-12-11T19:21:28.137493"
 }
