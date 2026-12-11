@@ -30309,7 +30309,28 @@
       "transliteration": "Yào xià diǎn yǔ le",
       "category": "Nature",
       "generated_at": "2026-12-10T17:25:46.645801"
+    },
+    {
+      "english": "Wishing you a joyful Lunar New Year.",
+      "chinese": "祝你元宵节快乐，天天开心。",
+      "transliteration": "Zhù nǐ yuán xiāo jié kuài lè, tiān tiān kāi xīn.",
+      "category": "Holidays",
+      "generated_at": "2026-12-11T03:08:00.267280"
+    },
+    {
+      "english": "Have a wonderful Mid-Autumn Festival.",
+      "chinese": "中秋快乐，和家人团圆吧。",
+      "transliteration": "Zhōng qiū kuài lè, hé jiā rén tuán yuán ba.",
+      "category": "Holidays",
+      "generated_at": "2026-12-11T03:08:00.267297"
+    },
+    {
+      "english": "Enjoy the dragon boat races today!",
+      "chinese": "端午快乐，粽子吃起来。",
+      "transliteration": "Duān wǔ kuài lè, zòng zi chī qǐ lái.",
+      "category": "Holidays",
+      "generated_at": "2026-12-11T03:08:00.267299"
     }
   ],
-  "last_updated": "2026-12-10T17:25:46.645803"
+  "last_updated": "2026-12-11T03:08:00.267301"
 }
