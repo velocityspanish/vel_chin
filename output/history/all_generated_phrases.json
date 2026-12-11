@@ -30330,7 +30330,28 @@
       "transliteration": "Duān wǔ kuài lè, zòng zi chī qǐ lái.",
       "category": "Holidays",
       "generated_at": "2026-12-11T03:08:00.267299"
+    },
+    {
+      "english": "I hope your tones get smoother, today.",
+      "chinese": "我希望你今天的语调更顺一点。",
+      "transliteration": "Wǒ xīwàng nǐ jīntiān de yǔdiào gèng shùn yìdiǎn.",
+      "category": "Hope",
+      "generated_at": "2026-12-11T11:24:43.594795"
+    },
+    {
+      "english": "Hope helps you ask politely, again.",
+      "chinese": "别怕，再问一句也没关系。",
+      "transliteration": "Bié pà, zài wèn yí jù yě méi guānxi.",
+      "category": "Hope",
+      "generated_at": "2026-12-11T11:24:43.594806"
+    },
+    {
+      "english": "Hope says, start with one clear sentence.",
+      "chinese": "先说一句清楚的话就行。",
+      "transliteration": "Xiān shuō yí jù qīngchu de huà jiù xíng.",
+      "category": "Hope",
+      "generated_at": "2026-12-11T11:24:43.594808"
     }
   ],
-  "last_updated": "2026-12-11T03:08:00.267301"
+  "last_updated": "2026-12-11T11:24:43.594809"
 }
