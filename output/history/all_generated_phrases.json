@@ -30393,7 +30393,28 @@
       "transliteration": "Wǒ yǒudiǎn lái wǎn le.",
       "category": "Time",
       "generated_at": "2026-12-12T03:06:07.378234"
+    },
+    {
+      "english": "Mom, can we go out?",
+      "chinese": "妈妈, 我们出去好吗？",
+      "transliteration": "Māma, wǒmen chūqù hǎo ma?",
+      "category": "Family Terms",
+      "generated_at": "2026-12-12T11:42:59.191097"
+    },
+    {
+      "english": "Dad, please open the door.",
+      "chinese": "爸爸, 帮我把门打开。",
+      "transliteration": "Bàba, bāng wǒ bǎ mén dǎkāi.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-12T11:42:59.191111"
+    },
+    {
+      "english": "Grandma is telling a story.",
+      "chinese": "奶奶在讲故事呢。",
+      "transliteration": "Nǎinai zài jiǎng gùshi ne.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-12T11:42:59.191113"
     }
   ],
-  "last_updated": "2026-12-12T03:06:07.378236"
+  "last_updated": "2026-12-12T11:42:59.191115"
 }
