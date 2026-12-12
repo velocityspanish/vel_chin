@@ -30372,7 +30372,28 @@
       "transliteration": "Méi guān xi, màn man lái.",
       "category": "Work",
       "generated_at": "2026-12-11T19:21:28.137491"
+    },
+    {
+      "english": "Do you have the time, please?",
+      "chinese": "你有时间吗？",
+      "transliteration": "Nǐ yǒu shíjiān ma?",
+      "category": "Time",
+      "generated_at": "2026-12-12T03:06:07.378216"
+    },
+    {
+      "english": "Check the clock, will you?",
+      "chinese": "看一下时钟，好吗？",
+      "transliteration": "Kàn yíxià shízhōng, hǎo ma?",
+      "category": "Time",
+      "generated_at": "2026-12-12T03:06:07.378232"
+    },
+    {
+      "english": "I’m running a bit late.",
+      "chinese": "我有点来晚了。",
+      "transliteration": "Wǒ yǒudiǎn lái wǎn le.",
+      "category": "Time",
+      "generated_at": "2026-12-12T03:06:07.378234"
     }
   ],
-  "last_updated": "2026-12-11T19:21:28.137493"
+  "last_updated": "2026-12-12T03:06:07.378236"
 }
