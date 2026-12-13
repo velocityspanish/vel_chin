@@ -30477,7 +30477,28 @@
       "transliteration": "Xià yí gè lù kǒu wǎng zuǒ zǒu",
       "category": "Directions",
       "generated_at": "2026-12-13T09:27:21.033641"
+    },
+    {
+      "english": "I need to check my bank balance.",
+      "chinese": "我想查一下银行卡余额。",
+      "transliteration": "Wǒ xiǎng chá yí xià yín háng kǎ yú é",
+      "category": "Finance",
+      "generated_at": "2026-12-13T16:49:31.332125"
+    },
+    {
+      "english": "Can you split the bill, please?",
+      "chinese": "能不能帮我分开结账？",
+      "transliteration": "Néng bù néng bāng wǒ fēn kāi jié zhàng",
+      "category": "Finance",
+      "generated_at": "2026-12-13T16:49:31.332142"
+    },
+    {
+      "english": "I spent more than I planned.",
+      "chinese": "我花的比计划多。",
+      "transliteration": "Wǒ huā de bǐ jì huà duō",
+      "category": "Finance",
+      "generated_at": "2026-12-13T16:49:31.332143"
     }
   ],
-  "last_updated": "2026-12-13T09:27:21.033643"
+  "last_updated": "2026-12-13T16:49:31.332145"
 }
