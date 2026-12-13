@@ -30456,7 +30456,28 @@
       "transliteration": "Wǒ yào chǎofàn, xiè xie.",
       "category": "Food",
       "generated_at": "2026-12-13T01:53:40.692276"
+    },
+    {
+      "english": "Turn right at the traffic light.",
+      "chinese": "在红绿灯那儿右转。",
+      "transliteration": "Zài hóng lǜ dēng nà'er yòu zhuǎn",
+      "category": "Directions",
+      "generated_at": "2026-12-13T09:27:21.033622"
+    },
+    {
+      "english": "Take the first left, please.",
+      "chinese": "请往左拐第一个路口。",
+      "transliteration": "Qǐng wǎng zuǒ guǎi dì yī gè lù kǒu",
+      "category": "Directions",
+      "generated_at": "2026-12-13T09:27:21.033638"
+    },
+    {
+      "english": "Go left at the next intersection.",
+      "chinese": "下一 个路口往左走。",
+      "transliteration": "Xià yí gè lù kǒu wǎng zuǒ zǒu",
+      "category": "Directions",
+      "generated_at": "2026-12-13T09:27:21.033641"
     }
   ],
-  "last_updated": "2026-12-13T01:53:40.692278"
+  "last_updated": "2026-12-13T09:27:21.033643"
 }
