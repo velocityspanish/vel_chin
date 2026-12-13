@@ -30435,7 +30435,28 @@
       "transliteration": "Wǒ zhēnxīn gǎnxiè nǐ",
       "category": "Love",
       "generated_at": "2026-12-12T17:30:19.418849"
+    },
+    {
+      "english": "This is delicious, thank you.",
+      "chinese": "这道菜真好吃，谢谢。",
+      "transliteration": "Zhè dào cài zhēn hǎo chī, xiè xie.",
+      "category": "Food",
+      "generated_at": "2026-12-13T01:53:40.692255"
+    },
+    {
+      "english": "May I try the special today?",
+      "chinese": "我能尝尝今天的招牌吗？",
+      "transliteration": "Wǒ néng cháng cháng jīntiān de zhāopái ma?",
+      "category": "Food",
+      "generated_at": "2026-12-13T01:53:40.692274"
+    },
+    {
+      "english": "I’ll have fried rice, please.",
+      "chinese": "我要炒饭，谢谢。",
+      "transliteration": "Wǒ yào chǎofàn, xiè xie.",
+      "category": "Food",
+      "generated_at": "2026-12-13T01:53:40.692276"
     }
   ],
-  "last_updated": "2026-12-12T17:30:19.418852"
+  "last_updated": "2026-12-13T01:53:40.692278"
 }
