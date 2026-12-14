@@ -30540,7 +30540,28 @@
       "transliteration": "Wǒ yào yì wǎn miàntiáo.",
       "category": "Restaurant",
       "generated_at": "2026-12-14T09:51:25.961510"
+    },
+    {
+      "english": "Can you speak more slowly?",
+      "chinese": "你能说慢一点吗？",
+      "transliteration": "Nǐ néng shuō màn yì diǎn ma?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-14T18:06:26.513966"
+    },
+    {
+      "english": "What time does it open?",
+      "chinese": "几点开始营业？",
+      "transliteration": "Jǐ diǎn kāi shǐ yíng yè?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-14T18:06:26.513979"
+    },
+    {
+      "english": "Is this seat taken?",
+      "chinese": "这儿有人坐吗？",
+      "transliteration": "Zhèr yǒu rén zuò ma?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-14T18:06:26.513981"
     }
   ],
-  "last_updated": "2026-12-14T09:51:25.961512"
+  "last_updated": "2026-12-14T18:06:26.513982"
 }
