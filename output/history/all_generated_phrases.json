@@ -30519,7 +30519,28 @@
       "transliteration": "Wǒmen xiànzài yìqǐ tīng zhège ba",
       "category": "Music",
       "generated_at": "2026-12-14T01:39:27.978770"
+    },
+    {
+      "english": "Could we have the menu, please?",
+      "chinese": "请问能给我菜单吗？",
+      "transliteration": "Qǐngwèn néng gěi wǒ cài dān ma?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-14T09:51:25.961494"
+    },
+    {
+      "english": "What do you recommend for today?",
+      "chinese": "今天你们推荐什么菜？",
+      "transliteration": "Jīntiān nǐmen tuījiàn shénme cài?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-14T09:51:25.961508"
+    },
+    {
+      "english": "I’d like one bowl of noodles.",
+      "chinese": "我要一碗面条。",
+      "transliteration": "Wǒ yào yì wǎn miàntiáo.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-14T09:51:25.961510"
     }
   ],
-  "last_updated": "2026-12-14T01:39:27.978771"
+  "last_updated": "2026-12-14T09:51:25.961512"
 }
