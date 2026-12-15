@@ -30603,7 +30603,28 @@
       "transliteration": "Bú cuò de cháng shì, zài shuō yí biàn",
       "category": "Success",
       "generated_at": "2026-12-15T15:57:17.564418"
+    },
+    {
+      "english": "Hello, how are you today?",
+      "chinese": "你好，你今天怎么样？",
+      "transliteration": "Nǐ hǎo, nǐ jīn tiān zěn me yàng",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-15T22:20:07.361475"
+    },
+    {
+      "english": "Nice to meet you, really.",
+      "chinese": "很高兴认识你，真的。",
+      "transliteration": "Hěn gāo xìng rèn shi nǐ, zhēn de",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-15T22:20:07.361489"
+    },
+    {
+      "english": "What’s your name, please?",
+      "chinese": "请问你叫什么名字？",
+      "transliteration": "Qǐng wèn nǐ jiào shén me míng zì",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-15T22:20:07.361491"
     }
   ],
-  "last_updated": "2026-12-15T15:57:17.564419"
+  "last_updated": "2026-12-15T22:20:07.361493"
 }
