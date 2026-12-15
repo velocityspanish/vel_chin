@@ -30582,7 +30582,28 @@
       "transliteration": "Duì le, wèi nǐ zì jǐ gǎn dào jiāo ào",
       "category": "Joy",
       "generated_at": "2026-12-15T07:26:47.388211"
+    },
+    {
+      "english": "Great work, keep going with confidence.",
+      "chinese": "干得不错，继续自信地说。",
+      "transliteration": "Gàn de bú cuò, jìxù zìxìn de shuō",
+      "category": "Success",
+      "generated_at": "2026-12-15T15:57:17.564403"
+    },
+    {
+      "english": "Nice! Don’t overthink, just speak.",
+      "chinese": "太好了！别想太多，直接说。",
+      "transliteration": "Tài hǎo le! Bié xiǎng tài duō, zhíjiē shuō",
+      "category": "Success",
+      "generated_at": "2026-12-15T15:57:17.564416"
+    },
+    {
+      "english": "Good attempt, now say it again.",
+      "chinese": "不错的尝试，再说一遍。",
+      "transliteration": "Bú cuò de cháng shì, zài shuō yí biàn",
+      "category": "Success",
+      "generated_at": "2026-12-15T15:57:17.564418"
     }
   ],
-  "last_updated": "2026-12-15T07:26:47.388213"
+  "last_updated": "2026-12-15T15:57:17.564419"
 }
