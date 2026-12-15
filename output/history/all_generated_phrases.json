@@ -30561,7 +30561,28 @@
       "transliteration": "Zhèr yǒu rén zuò ma?",
       "category": "Common Expressions",
       "generated_at": "2026-12-14T18:06:26.513981"
+    },
+    {
+      "english": "Let’s do it again, you can.",
+      "chinese": "再来一次, 你可以的。",
+      "transliteration": "Zài lái yí cì, nǐ kě yǐ de",
+      "category": "Joy",
+      "generated_at": "2026-12-15T07:26:47.388192"
+    },
+    {
+      "english": "Nice try, keep going, you’re close.",
+      "chinese": "不错, 再努力一点, 就要好了。",
+      "transliteration": "Bú cuò, zài nǔ lì yì diǎn, jiù yào hǎo le",
+      "category": "Joy",
+      "generated_at": "2026-12-15T07:26:47.388209"
+    },
+    {
+      "english": "That’s right, feel proud of yourself.",
+      "chinese": "对了, 为你自己感到骄傲。",
+      "transliteration": "Duì le, wèi nǐ zì jǐ gǎn dào jiāo ào",
+      "category": "Joy",
+      "generated_at": "2026-12-15T07:26:47.388211"
     }
   ],
-  "last_updated": "2026-12-14T18:06:26.513982"
+  "last_updated": "2026-12-15T07:26:47.388213"
 }
