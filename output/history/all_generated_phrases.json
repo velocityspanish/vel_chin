@@ -30624,7 +30624,28 @@
       "transliteration": "Qǐng wèn nǐ jiào shén me míng zì",
       "category": "Basic Phrases",
       "generated_at": "2026-12-15T22:20:07.361491"
+    },
+    {
+      "english": "You should eat something light.",
+      "chinese": "你该吃点清淡的。",
+      "transliteration": "Nǐ gāi chī diǎn qīngdàn de",
+      "category": "Health",
+      "generated_at": "2026-12-16T04:42:06.181646"
+    },
+    {
+      "english": "Let’s get some fresh air.",
+      "chinese": "我们去呼吸新鲜空气吧。",
+      "transliteration": "Wǒ men qù hū xī xīn xiān kōng qì ba",
+      "category": "Health",
+      "generated_at": "2026-12-16T04:42:06.181674"
+    },
+    {
+      "english": "Remember to wash your hands.",
+      "chinese": "记得洗手。",
+      "transliteration": "Jì de xǐ shǒu",
+      "category": "Health",
+      "generated_at": "2026-12-16T04:42:06.181676"
     }
   ],
-  "last_updated": "2026-12-15T22:20:07.361493"
+  "last_updated": "2026-12-16T04:42:06.181680"
 }
