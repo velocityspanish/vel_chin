@@ -30687,7 +30687,28 @@
       "transliteration": "Nǐ yǒu xūyào, suíshí gēn wǒ shuō",
       "category": "Kindness",
       "generated_at": "2026-12-16T13:49:50.590970"
+    },
+    {
+      "english": "I want to go play basketball.",
+      "chinese": "我想去打篮球。",
+      "transliteration": "Wǒ xiǎng qù dǎ lánqiú.",
+      "category": "Sports",
+      "generated_at": "2026-12-16T19:50:27.107956"
+    },
+    {
+      "english": "Let’s stretch before we run.",
+      "chinese": "我们跑步前先拉伸吧。",
+      "transliteration": "Wǒmen pǎobù qián xiān lāshēn ba.",
+      "category": "Sports",
+      "generated_at": "2026-12-16T19:50:27.107968"
+    },
+    {
+      "english": "How fast can you swim?",
+      "chinese": "你游泳能游多快？",
+      "transliteration": "Nǐ yóuyǒng néng yóu duō kuài?",
+      "category": "Sports",
+      "generated_at": "2026-12-16T19:50:27.107970"
     }
   ],
-  "last_updated": "2026-12-16T13:49:50.590972"
+  "last_updated": "2026-12-16T19:50:27.107971"
 }
