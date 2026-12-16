@@ -30666,7 +30666,28 @@
       "transliteration": "Wǒ xǐ huān zhè chéng sè, tè bié liàng yǎn.",
       "category": "Colors",
       "generated_at": "2026-12-16T09:43:43.137583"
+    },
+    {
+      "english": "Here, take it, I insist.",
+      "chinese": "给你吧，别客气。",
+      "transliteration": "Gěi nǐ ba, bié kèqi",
+      "category": "Kindness",
+      "generated_at": "2026-12-16T13:49:50.590957"
+    },
+    {
+      "english": "I understand, you’re doing great.",
+      "chinese": "我懂你，真的很棒。",
+      "transliteration": "Wǒ dǒng nǐ, zhēn de hěn bàng",
+      "category": "Kindness",
+      "generated_at": "2026-12-16T13:49:50.590968"
+    },
+    {
+      "english": "Let me know if you need anything.",
+      "chinese": "你有需要，随时跟我说。",
+      "transliteration": "Nǐ yǒu xūyào, suíshí gēn wǒ shuō",
+      "category": "Kindness",
+      "generated_at": "2026-12-16T13:49:50.590970"
     }
   ],
-  "last_updated": "2026-12-16T09:43:43.137585"
+  "last_updated": "2026-12-16T13:49:50.590972"
 }
