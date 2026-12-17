@@ -30708,7 +30708,28 @@
       "transliteration": "Nǐ yóuyǒng néng yóu duō kuài?",
       "category": "Sports",
       "generated_at": "2026-12-16T19:50:27.107970"
+    },
+    {
+      "english": "You can do it, one more try.",
+      "chinese": "你可以的, 再试一次。",
+      "transliteration": "Nǐ kě yǐ de, zài shì yí cì",
+      "category": "Perseverance",
+      "generated_at": "2026-12-17T02:03:03.397742"
+    },
+    {
+      "english": "Don’t stop, fix it as you go.",
+      "chinese": "别停, 边改边学。",
+      "transliteration": "Bié tíng, biān gǎi biān xué",
+      "category": "Perseverance",
+      "generated_at": "2026-12-17T02:03:03.397754"
+    },
+    {
+      "english": "Even today counts, keep practicing.",
+      "chinese": "今天也算, 继续练习。",
+      "transliteration": "Jīn tiān yě suàn, jì xù liàn xí",
+      "category": "Perseverance",
+      "generated_at": "2026-12-17T02:03:03.397756"
     }
   ],
-  "last_updated": "2026-12-16T19:50:27.107971"
+  "last_updated": "2026-12-17T02:03:03.397758"
 }
