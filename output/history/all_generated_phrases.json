@@ -30729,7 +30729,28 @@
       "transliteration": "Jīn tiān yě suàn, jì xù liàn xí",
       "category": "Perseverance",
       "generated_at": "2026-12-17T02:03:03.397756"
+    },
+    {
+      "english": "I’m nervous, so I’ll speak anyway.",
+      "chinese": "我有点紧张，还是说出来。",
+      "transliteration": "Wǒ yǒu diǎn jǐnzhāng， háishì shuō chūlái",
+      "category": "Courage",
+      "generated_at": "2026-12-17T09:01:02.223629"
+    },
+    {
+      "english": "Take a breath, then ask your question.",
+      "chinese": "先深呼吸，再问你的问题。",
+      "transliteration": "Xiān shēn hūxī， zài wèn nǐ de wèntí",
+      "category": "Courage",
+      "generated_at": "2026-12-17T09:01:02.223645"
+    },
+    {
+      "english": "It’s fine if I stumble, continue.",
+      "chinese": "磕巴也没关系，继续说。",
+      "transliteration": "Kēba yě méi guānxi， jìxù shuō",
+      "category": "Courage",
+      "generated_at": "2026-12-17T09:01:02.223647"
     }
   ],
-  "last_updated": "2026-12-17T02:03:03.397758"
+  "last_updated": "2026-12-17T09:01:02.223648"
 }
