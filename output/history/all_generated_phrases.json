@@ -30750,7 +30750,28 @@
       "transliteration": "Kēba yě méi guānxi， jìxù shuō",
       "category": "Courage",
       "generated_at": "2026-12-17T09:01:02.223647"
+    },
+    {
+      "english": "Hey, how have you been lately?",
+      "chinese": "嘿，你最近过得怎么样？",
+      "transliteration": "Hēi nǐ zuìjìn guò de zěnme yàng",
+      "category": "Greetings",
+      "generated_at": "2026-12-17T16:22:01.331594"
+    },
+    {
+      "english": "Good afternoon, hope you're doing well.",
+      "chinese": "下午好，祝你一切顺利。",
+      "transliteration": "Xiàwǔ hǎo zhù nǐ yīqiè shùnlì",
+      "category": "Greetings",
+      "generated_at": "2026-12-17T16:22:01.331605"
+    },
+    {
+      "english": "Hello, welcome to our place.",
+      "chinese": "你好，欢迎来我们这儿。",
+      "transliteration": "Nǐ hǎo huānyíng lái wǒmen zhèr",
+      "category": "Greetings",
+      "generated_at": "2026-12-17T16:22:01.331607"
     }
   ],
-  "last_updated": "2026-12-17T09:01:02.223648"
+  "last_updated": "2026-12-17T16:22:01.331609"
 }
