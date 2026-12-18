@@ -30771,7 +30771,28 @@
       "transliteration": "Nǐ hǎo huānyíng lái wǒmen zhèr",
       "category": "Greetings",
       "generated_at": "2026-12-17T16:22:01.331607"
+    },
+    {
+      "english": "I’ve got this, speak naturally.",
+      "chinese": "我行的, 自然说出来。",
+      "transliteration": "Wǒ xíng de zìrán shuō chūlái",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T01:13:10.411315"
+    },
+    {
+      "english": "Don’t worry, I’ll try again.",
+      "chinese": "别担心, 我会再试一次。",
+      "transliteration": "Bié dānxīn wǒ huì zài shì yí cì",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T01:13:10.411329"
+    },
+    {
+      "english": "Start small, one simple sentence.",
+      "chinese": "先从简单开始, 说一句就好。",
+      "transliteration": "Xiān cóng jiǎndān kāishǐ shuō yí jù jiù hǎo",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T01:13:10.411331"
     }
   ],
-  "last_updated": "2026-12-17T16:22:01.331609"
+  "last_updated": "2026-12-18T01:13:10.411334"
 }
