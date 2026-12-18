@@ -30792,7 +30792,28 @@
       "transliteration": "Xiān cóng jiǎndān kāishǐ shuō yí jù jiù hǎo",
       "category": "Confidence",
       "generated_at": "2026-12-18T01:13:10.411331"
+    },
+    {
+      "english": "It’s raining, take your umbrella.",
+      "chinese": "下雨了，带上雨伞吧。",
+      "transliteration": "Xià yǔ le, dài shàng yǔ sǎn ba.",
+      "category": "Weather",
+      "generated_at": "2026-12-18T08:58:18.443271"
+    },
+    {
+      "english": "The sun is out today, great!",
+      "chinese": "今天太阳出来了，真好！",
+      "transliteration": "Jīn tiān tài yáng chū lái le, zhēn hǎo!",
+      "category": "Weather",
+      "generated_at": "2026-12-18T08:58:18.443286"
+    },
+    {
+      "english": "It’s cold today, wear a coat.",
+      "chinese": "今天有点冷，穿件外套。",
+      "transliteration": "Jīn tiān yǒu diǎn lěng, chuān jiàn wài tào.",
+      "category": "Weather",
+      "generated_at": "2026-12-18T08:58:18.443288"
     }
   ],
-  "last_updated": "2026-12-18T01:13:10.411334"
+  "last_updated": "2026-12-18T08:58:18.443289"
 }
