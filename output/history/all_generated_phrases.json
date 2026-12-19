@@ -30855,7 +30855,28 @@
       "transliteration": "Duì zìjǐ nàixīn diǎn, nǐ huì dǒng de",
       "category": "Positive Life",
       "generated_at": "2026-12-19T01:01:26.775629"
+    },
+    {
+      "english": "Can I connect to Bluetooth here?",
+      "chinese": "我能在这儿配对蓝牙吗？",
+      "transliteration": "Wǒ néng zài zhèr pèi duì lán yá ma?",
+      "category": "Technology",
+      "generated_at": "2026-12-19T08:46:17.089122"
+    },
+    {
+      "english": "Please restart the app for me.",
+      "chinese": "帮我重启一下这个应用。",
+      "transliteration": "Bāng wǒ chóng qǐ yí xià zhè gè yìng yòng.",
+      "category": "Technology",
+      "generated_at": "2026-12-19T08:46:17.089134"
+    },
+    {
+      "english": "The video is buffering again.",
+      "chinese": "视频又在缓冲了。",
+      "transliteration": "Shì pín yòu zài huǎn chōng le.",
+      "category": "Technology",
+      "generated_at": "2026-12-19T08:46:17.089136"
     }
   ],
-  "last_updated": "2026-12-19T01:01:26.775631"
+  "last_updated": "2026-12-19T08:46:17.089138"
 }
