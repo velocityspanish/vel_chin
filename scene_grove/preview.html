@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080, height=1920">
+<title>Velocity · Grove Quest</title>
+<link rel="stylesheet" href="script-font.css">
+<link rel="stylesheet" href="grove.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="world" width="1080" height="1920"></canvas>
+
+  <div id="hud">
+    <div id="topbar">
+      <div class="tb-flag"><img id="flagImg" alt=""></div>
+      <div class="brand-text"><b id="brandTop">VELOCITY</b><span id="brandBottom">SPANISH</span></div>
+    </div>
+    <div id="stats">
+      <div class="pill stat" id="coinPill"><svg viewBox="0 0 40 40" class="coin-ico"><circle cx="20" cy="20" r="17" fill="#FFC62E" stroke="#C98A0A" stroke-width="3"/><circle cx="20" cy="20" r="10" fill="none" stroke="#FFE58A" stroke-width="3"/></svg><b id="coins">0</b></div>
+      <div class="pill stat" id="xpPill"><svg viewBox="0 0 40 40" class="star-ico"><path d="M20 3 L25 15 L38 16 L28 25 L31 38 L20 31 L9 38 L12 25 L2 16 L15 15Z" fill="#FFD84D" stroke="#C98A0A" stroke-width="2.5" stroke-linejoin="round"/></svg><b id="xp">0</b><i>XP</i></div>
+    </div>
+    <div id="track"><span class="track-label">QUEST</span>
+      <div class="vine"><div class="vine-fill" id="vineFill"></div></div>
+      <div class="node" id="node0"><span>1</span></div>
+      <div class="node" id="node1"><span>2</span></div>
+      <div class="node" id="node2"><span>3</span></div>
+      <div class="chest" id="chest"><svg viewBox="0 0 64 56"><rect x="6" y="22" width="52" height="30" rx="6" fill="#B5652B" stroke="#6B3510" stroke-width="4"/><path d="M6 26 C6 8 58 8 58 26Z" fill="#D9843F" stroke="#6B3510" stroke-width="4"/><rect x="27" y="22" width="10" height="14" rx="3" fill="#FFD84D" stroke="#6B3510" stroke-width="3"/></svg></div>
+    </div>
+  </div>
+
+  <div id="hook">
+    <div class="hook-q">Can you say these<br>in <span id="hookLang">Spanish</span>?</div>
+    <div class="hook-sub"><b id="hookN">3</b> quests · guess before <span class="heroName">Sprout</span>!</div>
+  </div>
+
+  <div id="quest" class="card">
+    <div class="card-head">
+      <span class="ribbon" id="questNo">QUEST 1/3</span>
+      <span class="chip" id="questCat">Love</span>
+      <span class="lang-label en-tag"><i class="dot en"></i>ENGLISH</span>
+    </div>
+    <div id="enText" class="en-text"></div>
+  </div>
+
+  <div id="guess" class="card">
+    <div class="g-ring"><svg viewBox="0 0 120 120"><circle class="g-bg" cx="60" cy="60" r="52"/><circle id="gArc" class="g-arc" cx="60" cy="60" r="52"/></svg><b id="gNum">3</b></div>
+    <div class="g-text"><b>GUESS IT!</b><span>Say it in <i id="gLang">Spanish</i> first!</span></div>
+  </div>
+
+  <div id="answer" class="card">
+    <div class="lang-label gold"><i class="dot nat"></i><span id="natLabel">ESPAÑOL</span></div>
+    <div id="tiles" class="tiles"></div>
+    <div id="sayLike" class="say-like"><span class="say-tag" id="sayTag">SAY IT LIKE</span><span id="sayText"></span></div>
+  </div>
+
+  <div id="turn"><div class="mic"><svg viewBox="0 0 40 40"><rect x="13" y="4" width="14" height="22" rx="7" fill="#fff"/><path d="M8 19 C8 33 32 33 32 19" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M20 31 V37" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/></svg><i class="ring r1"></i><i class="ring r2"></i></div><b>YOUR TURN · SAY IT!</b></div>
+
+  <div id="praise"><span id="praiseText">PERFECT!</span><b>+10 XP</b></div>
+
+  <div id="outro">
+    <div class="outro-ribbon">QUEST COMPLETE!</div>
+    <div class="outro-stars"><i id="star0">★</i><i id="star1">★</i><i id="star2">★</i></div>
+    <div class="outro-xp" id="outroXp">+30 XP</div>
+    <div id="ask">How many did you get?<br><b>Comment <span id="askNums">1, 2 or 3</span>!</b></div>
+    <div class="outro-follow"><svg class="bell" viewBox="0 0 40 40"><path d="M20 5 C12 5 10 12 10 18 V25 L6 30 H34 L30 25 V18 C30 12 28 5 20 5Z" fill="#FFD84D" stroke="#7A4A00" stroke-width="2.5" stroke-linejoin="round"/><circle cx="20" cy="33" r="4" fill="#FFD84D" stroke="#7A4A00" stroke-width="2.5"/></svg><b>FOLLOW</b><span id="outroHandle">@velocityspanish</span></div>
+  </div>
+
+  <canvas id="fx" width="1080" height="1920"></canvas>
+</div>
+<script src="worlds.js"></script>
+<script src="characters.js"></script>
+<script>window.__TIMELINE__ = {"brand": "VELOCITY CHINESE", "brand_top": "VELOCITY", "brand_bottom": "CHINESE", "handle": "@velocitychinese", "language": {"name": "Chinese", "native": "中文", "native_label": "中文", "translit_label": "PINYIN", "rtl": false, "char_tiles": false, "flag": "cn", "tile_scale": 1.16}, "category": {"english": "Positive Life", "native": "积极人生", "icon": "sun", "accent": "#58CC02"}, "theme_id": "duo", "theme": {"name": "Duo Green", "bg": "#58CC02", "bg2": "#8FE63D", "card": "#FFFDF6", "ink": "#263A0A", "colors": ["#FFC800", "#1CB0F6", "#FF4B4B", "#CE82FF", "#FF9600"], "worlds": ["#58CC02", "#8FE63D", "#1CB0F6", "#FFC800", "#FF8FA3"]}, "recipe": {"id": "grove-3", "theme": "duo", "phrases": 3, "pace": "standard", "music": "bright", "hook": "question", "style": "grove", "intro": 1.3, "outro": 3.6, "guess": 1.6, "native_rate": "-22%", "set": "bamboo", "cast": {"hero": "panda"}}, "style": "grove", "set": "bamboo", "cast": {"hero": "panda"}, "hook": "CAN YOU SAY IT?", "music": "bright", "streak": 7, "xp": 30, "intro": {"start": 0.0, "end": 1.3}, "phrases": [{"index": 0, "english": "Be patient with yourself, you’ll get it", "native": "对自己耐心点，你会懂的", "transliteration": "Duì zìjǐ nàixīn diǎn, nǐ huì dǒng de", "start": 1.3, "end": 15.282, "en_start": 1.68, "en_end": 4.32, "guess_start": 4.44, "nat_reveal": 6.34, "vi_start": 6.54, "vi_end": 10.236, "vi_repeat_start": 10.886, "vi_repeat_end": 14.582, "en_words": [{"t0": 1.78, "t1": 1.959}, {"t0": 1.971, "t1": 2.418}, {"t0": 2.43, "t1": 2.533}, {"t0": 2.545, "t1": 3.132}, {"t0": 3.298, "t1": 3.438}, {"t0": 3.451, "t1": 3.642}, {"t0": 3.655, "t1": 3.923}], "vi_words": [{"t0": 6.654, "t1": 7.432, "text": "对自己"}, {"t0": 7.432, "t1": 8.469, "text": "耐心点，"}, {"t0": 8.469, "t1": 8.988, "text": "你会"}, {"t0": 8.988, "t1": 9.507, "text": "懂的"}], "vi_words_repeat": [{"t0": 11.0, "t1": 11.778, "text": "对自己"}, {"t0": 11.778, "t1": 12.815, "text": "耐心点，"}, {"t0": 12.815, "t1": 13.334, "text": "你会"}, {"t0": 13.334, "t1": 13.853, "text": "懂的"}]}, {"index": 1, "english": "Keep going, small progress counts", "native": "继续呀，小进步也很重要", "transliteration": "Jìxù ya, xiǎo jìnbù yě hěn zhòngyào", "start": 15.282, "end": 29.288, "en_start": 15.662, "en_end": 18.374, "guess_start": 18.494, "nat_reveal": 20.394, "vi_start": 20.594, "vi_end": 24.266, "vi_repeat_start": 24.916, "vi_repeat_end": 28.588, "en_words": [{"t0": 15.762, "t1": 16.017}, {"t0": 16.03, "t1": 16.438}, {"t0": 16.54, "t1": 16.923}, {"t0": 16.935, "t1": 17.42}, {"t0": 17.433, "t1": 17.994}], "vi_words": [{"t0": 20.708, "t1": 21.728, "text": "继续呀，"}, {"t0": 21.728, "t1": 22.493, "text": "小进步"}, {"t0": 22.493, "t1": 23.513, "text": "也很重要"}], "vi_words_repeat": [{"t0": 25.03, "t1": 26.05, "text": "继续呀，"}, {"t0": 26.05, "t1": 26.815, "text": "小进步"}, {"t0": 26.815, "t1": 27.835, "text": "也很重要"}]}, {"index": 2, "english": "You’re doing it, take your time", "native": "你在做到呢，慢慢来", "transliteration": "Nǐ zài zuò dào ne, màn man lái", "start": 29.288, "end": 41.806, "en_start": 29.668, "en_end": 31.756, "guess_start": 31.876, "nat_reveal": 33.776, "vi_start": 33.976, "vi_end": 37.216, "vi_repeat_start": 37.866, "vi_repeat_end": 41.106, "en_words": [{"t0": 29.768, "t1": 29.998}, {"t0": 30.01, "t1": 30.291}, {"t0": 30.304, "t1": 30.482}, {"t0": 30.648, "t1": 30.827}, {"t0": 30.839, "t1": 30.954}, {"t0": 30.967, "t1": 31.375}], "vi_words": [{"t0": 34.09, "t1": 34.624, "text": "你在"}, {"t0": 34.624, "t1": 35.693, "text": "做到呢，"}, {"t0": 35.693, "t1": 36.494, "text": "慢慢来"}], "vi_words_repeat": [{"t0": 37.98, "t1": 38.514, "text": "你在"}, {"t0": 38.514, "t1": 39.583, "text": "做到呢，"}, {"t0": 39.583, "t1": 40.384, "text": "慢慢来"}]}], "outro": {"start": 41.806, "end": 45.406}, "duration": 45.406, "fps": 30, "thumb_t": 34.626, "sfx": [{"t": 0.2, "kind": "pop", "gain": 0.32}, {"t": 1.05, "kind": "chime", "gain": 0.24}, {"t": 4.59, "kind": "pop", "gain": 0.14}, {"t": 5.023, "kind": "pop", "gain": 0.14}, {"t": 5.457, "kind": "pop", "gain": 0.14}, {"t": 6.34, "kind": "pop", "gain": 0.38}, {"t": 10.886, "kind": "pop", "gain": 0.22}, {"t": 14.602, "kind": "ding", "gain": 0.18}, {"t": 18.644, "kind": "pop", "gain": 0.14}, {"t": 19.077, "kind": "pop", "gain": 0.14}, {"t": 19.511, "kind": "pop", "gain": 0.14}, {"t": 20.394, "kind": "pop", "gain": 0.38}, {"t": 24.916, "kind": "pop", "gain": 0.22}, {"t": 28.608, "kind": "ding", "gain": 0.18}, {"t": 32.026, "kind": "pop", "gain": 0.14}, {"t": 32.459, "kind": "pop", "gain": 0.14}, {"t": 32.893, "kind": "pop", "gain": 0.14}, {"t": 33.776, "kind": "pop", "gain": 0.38}, {"t": 37.866, "kind": "pop", "gain": 0.22}, {"t": 41.126, "kind": "ding", "gain": 0.18}, {"t": 42.006, "kind": "success", "gain": 0.35}, {"t": 43.356, "kind": "sparkle", "gain": 0.22}], "fx": [{"t": 1.2, "x": 540, "y": 900, "count": 30, "power": 0.85}, {"t": 1.72, "x": 900, "y": 300, "count": 12, "power": 0.55}, {"t": 6.37, "x": 540, "y": 900, "count": 34, "power": 0.95}, {"t": 14.622, "x": 540, "y": 1180, "count": 18, "power": 0.7}, {"t": 15.702, "x": 900, "y": 300, "count": 12, "power": 0.55}, {"t": 20.424, "x": 540, "y": 900, "count": 34, "power": 0.95}, {"t": 28.628, "x": 540, "y": 1180, "count": 18, "power": 0.7}, {"t": 29.708, "x": 900, "y": 300, "count": 12, "power": 0.55}, {"t": 33.806, "x": 540, "y": 900, "count": 34, "power": 0.95}, {"t": 41.146, "x": 540, "y": 1180, "count": 18, "power": 0.7}, {"t": 42.156, "x": 540, "y": 760, "count": 28, "power": 0.85}, {"t": 43.456, "x": 540, "y": 1040, "count": 22, "power": 0.8}], "estimate": 45.406}; window.__AUDIO_SRC__ = "../../../../../../../../../AppData/Local/Temp/claude/s/660920987794/scratchpad/tests/vel_chin/lessons/Positive_Life_20261219_095519/mix.wav";</script>
+<script src="scene.js"></script>
+</body>
+</html>
