@@ -11,3 +11,5 @@ output/latest.txt
 scene/preview.html
 scene/.preview_*.json
 scene_storybook/preview.html
+
+scene_grove/preview.html
