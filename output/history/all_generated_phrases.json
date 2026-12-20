@@ -30897,7 +30897,28 @@
       "transliteration": "Jué chá shēntǐ, bùbì jí zhe tiáozhěng",
       "category": "Mindfulness",
       "generated_at": "2026-12-19T15:25:13.243878"
+    },
+    {
+      "english": "I text you when I’m free.",
+      "chinese": "我有空就给你发消息。",
+      "transliteration": "Wǒ yǒu kòng jiù gěi nǐ fā xiāo xī.",
+      "category": "Relationships",
+      "generated_at": "2026-12-20T00:27:13.915214"
+    },
+    {
+      "english": "Can we talk later, please?",
+      "chinese": "我们晚点聊聊，好吗？",
+      "transliteration": "Wǒ men wǎn diǎn liáo liáo, hǎo ma?",
+      "category": "Relationships",
+      "generated_at": "2026-12-20T00:27:13.915231"
+    },
+    {
+      "english": "I feel safe with you.",
+      "chinese": "和你在一起我很安心。",
+      "transliteration": "Hé nǐ zài yì qǐ wǒ hěn ān xīn.",
+      "category": "Relationships",
+      "generated_at": "2026-12-20T00:27:13.915233"
     }
   ],
-  "last_updated": "2026-12-19T15:25:13.243880"
+  "last_updated": "2026-12-20T00:27:13.915235"
 }
