@@ -30918,7 +30918,28 @@
       "transliteration": "Hé nǐ zài yì qǐ wǒ hěn ān xīn.",
       "category": "Relationships",
       "generated_at": "2026-12-20T00:27:13.915233"
+    },
+    {
+      "english": "You’ve got this, take one breath.",
+      "chinese": "你可以的，先深呼吸一下。",
+      "transliteration": "Nǐ kě yǐ de, xiān shēn hū xī yí xià",
+      "category": "Hope",
+      "generated_at": "2026-12-20T08:49:51.869589"
+    },
+    {
+      "english": "Today’s small progress still counts.",
+      "chinese": "今天进步一点点也算。",
+      "transliteration": "Jīn tiān jìn bù yì diǎn diǎn yě suàn",
+      "category": "Hope",
+      "generated_at": "2026-12-20T08:49:51.869604"
+    },
+    {
+      "english": "Ask slowly, and keep your smile.",
+      "chinese": "慢慢问，别忘了微笑。",
+      "transliteration": "Màn màn wèn, bié wàng le wēi xiào",
+      "category": "Hope",
+      "generated_at": "2026-12-20T08:49:51.869606"
     }
   ],
-  "last_updated": "2026-12-20T00:27:13.915235"
+  "last_updated": "2026-12-20T08:49:51.869607"
 }
