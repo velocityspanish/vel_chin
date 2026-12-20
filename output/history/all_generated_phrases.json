@@ -30939,7 +30939,28 @@
       "transliteration": "Màn màn wèn, bié wàng le wēi xiào",
       "category": "Hope",
       "generated_at": "2026-12-20T08:49:51.869606"
+    },
+    {
+      "english": "Which bus goes to the airport?",
+      "chinese": "去机场坐哪路公交车？",
+      "transliteration": "Qù jīchǎng zuò nǎ lù gōngjiāo chē",
+      "category": "Travel",
+      "generated_at": "2026-12-20T15:37:01.408575"
+    },
+    {
+      "english": "Is there a locker for luggage?",
+      "chinese": "有寄存行李的柜子吗？",
+      "transliteration": "Yǒu jìcún xínglǐ de guìzi ma",
+      "category": "Travel",
+      "generated_at": "2026-12-20T15:37:01.408592"
+    },
+    {
+      "english": "What’s the best way to get there?",
+      "chinese": "去那里怎么走最方便？",
+      "transliteration": "Qù nàlǐ zěnme zǒu zuì fāngbiàn",
+      "category": "Travel",
+      "generated_at": "2026-12-20T15:37:01.408594"
     }
   ],
-  "last_updated": "2026-12-20T08:49:51.869607"
+  "last_updated": "2026-12-20T15:37:01.408596"
 }
