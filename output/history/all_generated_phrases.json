@@ -30960,7 +30960,28 @@
       "transliteration": "Qù nàlǐ zěnme zǒu zuì fāngbiàn",
       "category": "Travel",
       "generated_at": "2026-12-20T15:37:01.408594"
+    },
+    {
+      "english": "Mom, I’m home now.",
+      "chinese": "妈妈, 我回来了。",
+      "transliteration": "Māmā, wǒ huíláile.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-21T00:55:02.191730"
+    },
+    {
+      "english": "Dad, the keys are missing.",
+      "chinese": "爸爸, 钥匙不见了。",
+      "transliteration": "Bàba, yàoshi bújiàn le.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-21T00:55:02.191746"
+    },
+    {
+      "english": "Grandpa, your tea is ready.",
+      "chinese": "爷爷, 茶好了。",
+      "transliteration": "Yéye, chá hǎo le.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-21T00:55:02.191748"
     }
   ],
-  "last_updated": "2026-12-20T15:37:01.408596"
+  "last_updated": "2026-12-21T00:55:02.191750"
 }
