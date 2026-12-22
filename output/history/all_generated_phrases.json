@@ -31044,7 +31044,28 @@
       "transliteration": "Fàng màn yìdiǎn, zìxìn bié diào",
       "category": "Patience",
       "generated_at": "2026-12-22T03:01:06.018533"
+    },
+    {
+      "english": "The wind feels cool today, wow.",
+      "chinese": "今天风真凉，哇！",
+      "transliteration": "Jīn tiān fēng zhēn liáng, wǒ！",
+      "category": "Nature",
+      "generated_at": "2026-12-22T09:40:22.160087"
+    },
+    {
+      "english": "Clouds are gathering over the hills.",
+      "chinese": "山上乌云在聚集。",
+      "transliteration": "Shān shàng wū yún zài jù jí.",
+      "category": "Nature",
+      "generated_at": "2026-12-22T09:40:22.160103"
+    },
+    {
+      "english": "The river is moving very fast.",
+      "chinese": "这条河水流得很快。",
+      "transliteration": "Zhè tiáo hé shuǐ liú de hěn kuài.",
+      "category": "Nature",
+      "generated_at": "2026-12-22T09:40:22.160104"
     }
   ],
-  "last_updated": "2026-12-22T03:01:06.018536"
+  "last_updated": "2026-12-22T09:40:22.160106"
 }
