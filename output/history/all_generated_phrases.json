@@ -31023,7 +31023,28 @@
       "transliteration": "Shuō shíhuà wǒ jīntiān yǒudiǎn nánguò.",
       "category": "Feelings",
       "generated_at": "2026-12-21T19:42:59.426723"
+    },
+    {
+      "english": "Take your time, your ears will learn.",
+      "chinese": "慢慢来，你的耳朵会学会。",
+      "transliteration": "Màn man lái, nǐ de ěrduo huì xué huì",
+      "category": "Patience",
+      "generated_at": "2026-12-22T03:01:06.018518"
+    },
+    {
+      "english": "Relax, you can try again later.",
+      "chinese": "别紧张，等会儿再试也行。",
+      "transliteration": "Bié jǐnzhāng, děng huì ér zài shì yě xíng",
+      "category": "Patience",
+      "generated_at": "2026-12-22T03:01:06.018531"
+    },
+    {
+      "english": "Gentle pace, keep your confidence steady.",
+      "chinese": "放慢一点，自信别掉。",
+      "transliteration": "Fàng màn yìdiǎn, zìxìn bié diào",
+      "category": "Patience",
+      "generated_at": "2026-12-22T03:01:06.018533"
     }
   ],
-  "last_updated": "2026-12-21T19:42:59.426725"
+  "last_updated": "2026-12-22T03:01:06.018536"
 }
