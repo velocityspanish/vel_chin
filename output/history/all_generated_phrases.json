@@ -31107,7 +31107,28 @@
       "transliteration": "Máng de shíhòu yě liàn, bié děng kōngxián.",
       "category": "Motivation",
       "generated_at": "2026-12-23T01:58:35.588944"
+    },
+    {
+      "english": "I’m so happy for you, nice!",
+      "chinese": "我为你开心，太好了！",
+      "transliteration": "Wǒ wèi nǐ kāixīn, tài hǎo le!",
+      "category": "Joy",
+      "generated_at": "2026-12-23T09:18:52.202816"
+    },
+    {
+      "english": "You’ve got this, keep smiling.",
+      "chinese": "你可以的，继续微笑。",
+      "transliteration": "Nǐ kěyǐ de, jìxù wēixiào",
+      "category": "Joy",
+      "generated_at": "2026-12-23T09:18:52.202832"
+    },
+    {
+      "english": "Great timing, you’re learning fast.",
+      "chinese": "时机刚刚好，你学得真快。",
+      "transliteration": "Shíjī gānggāng hǎo, nǐ xué de zhēn kuài",
+      "category": "Joy",
+      "generated_at": "2026-12-23T09:18:52.202833"
     }
   ],
-  "last_updated": "2026-12-23T01:58:35.588946"
+  "last_updated": "2026-12-23T09:18:52.202835"
 }
