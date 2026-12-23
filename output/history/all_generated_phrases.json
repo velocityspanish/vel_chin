@@ -31128,7 +31128,28 @@
       "transliteration": "Shíjī gānggāng hǎo, nǐ xué de zhēn kuài",
       "category": "Joy",
       "generated_at": "2026-12-23T09:18:52.202833"
+    },
+    {
+      "english": "Where does it hurt, exactly?",
+      "chinese": "你哪里不舒服，具体是哪儿？",
+      "transliteration": "Nǐ nǎlǐ bú shūfu, jùtǐ shì nǎr?",
+      "category": "Body Parts",
+      "generated_at": "2026-12-23T17:06:32.088161"
+    },
+    {
+      "english": "I can't bend my neck.",
+      "chinese": "我脖子转不动了。",
+      "transliteration": "Wǒ bózi zhuǎn bú dòng le.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-23T17:06:32.088175"
+    },
+    {
+      "english": "My head feels really heavy.",
+      "chinese": "我头沉沉的。",
+      "transliteration": "Wǒ tóu chén chén de.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-23T17:06:32.088177"
     }
   ],
-  "last_updated": "2026-12-23T09:18:52.202835"
+  "last_updated": "2026-12-23T17:06:32.088178"
 }
