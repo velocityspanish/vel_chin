@@ -31149,7 +31149,28 @@
       "transliteration": "Wǒ tóu chén chén de.",
       "category": "Body Parts",
       "generated_at": "2026-12-23T17:06:32.088177"
+    },
+    {
+      "english": "Nice try, let’s improve one part.",
+      "chinese": "不错，再把这个地方说准。",
+      "transliteration": "Bú cuò, zài bǎ zhè ge dì fāng shuō zhǔn",
+      "category": "Success",
+      "generated_at": "2026-12-24T02:14:02.546959"
+    },
+    {
+      "english": "Great, you understood me clearly.",
+      "chinese": "很好，你听懂了。",
+      "transliteration": "Hěn hǎo, nǐ tīng dǒng le",
+      "category": "Success",
+      "generated_at": "2026-12-24T02:14:02.546973"
+    },
+    {
+      "english": "Breathe, then say it smoothly.",
+      "chinese": "先深呼吸，再顺一点说。",
+      "transliteration": "Xiān shēn hū xī, zài shùn yí diǎn shuō",
+      "category": "Success",
+      "generated_at": "2026-12-24T02:14:02.546975"
     }
   ],
-  "last_updated": "2026-12-23T17:06:32.088178"
+  "last_updated": "2026-12-24T02:14:02.546977"
 }
