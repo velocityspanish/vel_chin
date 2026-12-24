@@ -31170,7 +31170,28 @@
       "transliteration": "Xiān shēn hū xī, zài shùn yí diǎn shuō",
       "category": "Success",
       "generated_at": "2026-12-24T02:14:02.546975"
+    },
+    {
+      "english": "It’s not too early, right?",
+      "chinese": "现在还不算太早吧？",
+      "transliteration": "Xiànzài hái bù suàn tài zǎo ba?",
+      "category": "Time",
+      "generated_at": "2026-12-24T09:35:59.519031"
+    },
+    {
+      "english": "We have time to grab coffee.",
+      "chinese": "我们还有时间去喝杯咖啡。",
+      "transliteration": "Wǒmen hái yǒu shíjiān qù hē bēi kāfēi.",
+      "category": "Time",
+      "generated_at": "2026-12-24T09:35:59.519046"
+    },
+    {
+      "english": "I need to leave at eight.",
+      "chinese": "我得八点出门。",
+      "transliteration": "Wǒ děi bā diǎn chūmén.",
+      "category": "Time",
+      "generated_at": "2026-12-24T09:35:59.519048"
     }
   ],
-  "last_updated": "2026-12-24T02:14:02.546977"
+  "last_updated": "2026-12-24T09:35:59.519050"
 }
