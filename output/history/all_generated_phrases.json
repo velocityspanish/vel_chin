@@ -31191,7 +31191,28 @@
       "transliteration": "Wǒ děi bā diǎn chūmén.",
       "category": "Time",
       "generated_at": "2026-12-24T09:35:59.519048"
+    },
+    {
+      "english": "I can say it, slowly.",
+      "chinese": "我可以说出来, 慢一点。",
+      "transliteration": "Wǒ kěyǐ shuō chūlái, màn yìdiǎn.",
+      "category": "Growth",
+      "generated_at": "2026-12-24T17:06:40.395325"
+    },
+    {
+      "english": "Let’s start with one easy sentence.",
+      "chinese": "我们先从一句简单的开始。",
+      "transliteration": "Wǒmen xiān cóng yì jù jiǎndān de kāishǐ.",
+      "category": "Growth",
+      "generated_at": "2026-12-24T17:06:40.395341"
+    },
+    {
+      "english": "That sounds right to me.",
+      "chinese": "听起来很对。",
+      "transliteration": "Tīng qǐlái hěn duì.",
+      "category": "Growth",
+      "generated_at": "2026-12-24T17:06:40.395342"
     }
   ],
-  "last_updated": "2026-12-24T09:35:59.519050"
+  "last_updated": "2026-12-24T17:06:40.395344"
 }
