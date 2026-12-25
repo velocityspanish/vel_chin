@@ -31254,7 +31254,28 @@
       "transliteration": "Wǒ zài yào liù gè kě yǐ ma",
       "category": "Numbers",
       "generated_at": "2026-12-25T09:39:32.405332"
+    },
+    {
+      "english": "Drink water slowly, don’t rush.",
+      "chinese": "慢慢喝点水，别着急。",
+      "transliteration": "Màn man hē diǎn shuǐ, bié zháo jí",
+      "category": "Health",
+      "generated_at": "2026-12-25T17:08:50.560183"
+    },
+    {
+      "english": "How’s your body feeling right now?",
+      "chinese": "你现在身体感觉怎么样？",
+      "transliteration": "Nǐ xiànzài shēntǐ gǎnjué zěnmeyàng",
+      "category": "Health",
+      "generated_at": "2026-12-25T17:08:50.560200"
+    },
+    {
+      "english": "You look tired, rest a bit.",
+      "chinese": "你看起来很累，休息一下。",
+      "transliteration": "Nǐ kàn qǐlái hěn lèi, xiūxi yíxià",
+      "category": "Health",
+      "generated_at": "2026-12-25T17:08:50.560202"
     }
   ],
-  "last_updated": "2026-12-25T09:39:32.405334"
+  "last_updated": "2026-12-25T17:08:50.560205"
 }
