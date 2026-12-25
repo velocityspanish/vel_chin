@@ -31233,7 +31233,28 @@
       "transliteration": "Xièxie, nǐ shuōhuà de yǔqì hěn wēnhé yòu yǒuyòng",
       "category": "Gratitude",
       "generated_at": "2026-12-25T02:10:03.743243"
+    },
+    {
+      "english": "I’ll take three, please.",
+      "chinese": "我要三个，麻烦你。",
+      "transliteration": "Wǒ yào sān gè, má fan nǐ",
+      "category": "Numbers",
+      "generated_at": "2026-12-25T09:39:32.405313"
+    },
+    {
+      "english": "How many do you have?",
+      "chinese": "你有多少个？",
+      "transliteration": "Nǐ yǒu duō shǎo gè",
+      "category": "Numbers",
+      "generated_at": "2026-12-25T09:39:32.405330"
+    },
+    {
+      "english": "Can I have six more?",
+      "chinese": "我再要六个可以吗？",
+      "transliteration": "Wǒ zài yào liù gè kě yǐ ma",
+      "category": "Numbers",
+      "generated_at": "2026-12-25T09:39:32.405332"
     }
   ],
-  "last_updated": "2026-12-25T02:10:03.743245"
+  "last_updated": "2026-12-25T09:39:32.405334"
 }
