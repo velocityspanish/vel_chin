@@ -31317,7 +31317,28 @@
       "transliteration": "Zài shuō yī biàn, yòng gèng qīngsōng de fāngshì",
       "category": "Strength",
       "generated_at": "2026-12-26T09:13:04.358861"
+    },
+    {
+      "english": "I’m watching my monthly spending closely,",
+      "chinese": "我在紧盯每月开销。",
+      "transliteration": "Wǒ zài jǐn dīng měi yuè kāi xiāo.",
+      "category": "Finance",
+      "generated_at": "2026-12-26T16:05:22.985912"
+    },
+    {
+      "english": "Where’s the ATM nearest to here?",
+      "chinese": "附近哪儿有最近的自动取款机？",
+      "transliteration": "Fù jìn nǎr yǒu zuì jìn de zì dòng qǔ kuǎn jī?",
+      "category": "Finance",
+      "generated_at": "2026-12-26T16:05:22.985925"
+    },
+    {
+      "english": "I want to transfer money right now,",
+      "chinese": "我现在想转账。",
+      "transliteration": "Wǒ xiàn zài xiǎng zhuǎn zhàng.",
+      "category": "Finance",
+      "generated_at": "2026-12-26T16:05:22.985927"
     }
   ],
-  "last_updated": "2026-12-26T09:13:04.358863"
+  "last_updated": "2026-12-26T16:05:22.985929"
 }
