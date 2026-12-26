@@ -31296,7 +31296,28 @@
       "transliteration": "Wèn yí jù jiù hǎo, rán hòu tíng xià",
       "category": "Purpose",
       "generated_at": "2026-12-26T02:01:35.822947"
+    },
+    {
+      "english": "Speak slowly, your meaning stays clear.",
+      "chinese": "慢慢说, 你的意思更清楚。",
+      "transliteration": "Màn màn shuō, nǐ de yìsi gèng qīngchu",
+      "category": "Strength",
+      "generated_at": "2026-12-26T09:13:04.358845"
+    },
+    {
+      "english": "Relax your mouth, then continue.",
+      "chinese": "放松嘴巴, 再继续。",
+      "transliteration": "Fàngsōng zuǐba, zài jìxù",
+      "category": "Strength",
+      "generated_at": "2026-12-26T09:13:04.358859"
+    },
+    {
+      "english": "Say it again, but easier.",
+      "chinese": "再说一遍, 用更轻松的方式。",
+      "transliteration": "Zài shuō yī biàn, yòng gèng qīngsōng de fāngshì",
+      "category": "Strength",
+      "generated_at": "2026-12-26T09:13:04.358861"
     }
   ],
-  "last_updated": "2026-12-26T02:01:35.822949"
+  "last_updated": "2026-12-26T09:13:04.358863"
 }
