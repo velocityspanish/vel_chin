@@ -31275,7 +31275,28 @@
       "transliteration": "Nǐ kàn qǐlái hěn lèi, xiūxi yíxià",
       "category": "Health",
       "generated_at": "2026-12-25T17:08:50.560202"
+    },
+    {
+      "english": "Use this word, today, not later.",
+      "chinese": "把这个词, 今天就用。",
+      "transliteration": "Bǎ zhège cí, jīn tiān jiù yòng",
+      "category": "Purpose",
+      "generated_at": "2026-12-26T02:01:35.822932"
+    },
+    {
+      "english": "I’ll speak up, then listen carefully.",
+      "chinese": "我先说清楚, 再认真听。",
+      "transliteration": "Wǒ xiān shuō qīng chǔ, zài rèn zhēn tīng",
+      "category": "Purpose",
+      "generated_at": "2026-12-26T02:01:35.822945"
+    },
+    {
+      "english": "Ask one question, then stop talking.",
+      "chinese": "问一句就好, 然后停下。",
+      "transliteration": "Wèn yí jù jiù hǎo, rán hòu tíng xià",
+      "category": "Purpose",
+      "generated_at": "2026-12-26T02:01:35.822947"
     }
   ],
-  "last_updated": "2026-12-25T17:08:50.560205"
+  "last_updated": "2026-12-26T02:01:35.822949"
 }
