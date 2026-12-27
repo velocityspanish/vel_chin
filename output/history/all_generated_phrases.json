@@ -31359,7 +31359,28 @@
       "transliteration": "Wǒ kě yǐ màn yì diǎn, zhè yàng gèng hǎo",
       "category": "Inner Peace",
       "generated_at": "2026-12-27T01:11:28.139637"
+    },
+    {
+      "english": "I want to enroll in a course.",
+      "chinese": "我想报名上课。",
+      "transliteration": "Wǒ xiǎng bào míng shàng kè.",
+      "category": "Education",
+      "generated_at": "2026-12-27T09:35:55.403605"
+    },
+    {
+      "english": "Where is the classroom, please?",
+      "chinese": "教室在哪里，请问？",
+      "transliteration": "Jiàoshì zài nǎ lǐ, qǐng wèn?",
+      "category": "Education",
+      "generated_at": "2026-12-27T09:35:55.403618"
+    },
+    {
+      "english": "Can you explain that again?",
+      "chinese": "你能再讲一遍吗？",
+      "transliteration": "Nǐ néng zài jiǎng yí biàn ma?",
+      "category": "Education",
+      "generated_at": "2026-12-27T09:35:55.403620"
     }
   ],
-  "last_updated": "2026-12-27T01:11:28.139638"
+  "last_updated": "2026-12-27T09:35:55.403622"
 }
