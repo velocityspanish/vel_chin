@@ -31380,7 +31380,28 @@
       "transliteration": "Nǐ néng zài jiǎng yí biàn ma?",
       "category": "Education",
       "generated_at": "2026-12-27T09:35:55.403620"
+    },
+    {
+      "english": "I need your help with this, please.",
+      "chinese": "我需要你帮我一下。",
+      "transliteration": "Wǒ xūyào nǐ bāng wǒ yíxià",
+      "category": "Work",
+      "generated_at": "2026-12-27T16:51:37.687858"
+    },
+    {
+      "english": "Could we meet later today, maybe?",
+      "chinese": "今天晚点可以见面吗？",
+      "transliteration": "Jīntiān wǎndiǎn kěyǐ jiànmiàn ma",
+      "category": "Work",
+      "generated_at": "2026-12-27T16:51:37.687872"
+    },
+    {
+      "english": "I’ll send the file after lunch.",
+      "chinese": "午饭后我就把文件发你。",
+      "transliteration": "Wǔfàn hòu wǒ jiù bǎ wénjiàn fā nǐ",
+      "category": "Work",
+      "generated_at": "2026-12-27T16:51:37.687874"
     }
   ],
-  "last_updated": "2026-12-27T09:35:55.403622"
+  "last_updated": "2026-12-27T16:51:37.687876"
 }
