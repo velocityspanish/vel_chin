@@ -31422,7 +31422,28 @@
       "transliteration": "Jīn tiān yǒu yōu huì ma?",
       "category": "Shopping",
       "generated_at": "2026-12-28T01:57:07.210455"
+    },
+    {
+      "english": "I wake up, then check my phone.",
+      "chinese": "我醒来, 先看手机。",
+      "transliteration": "Wǒ xǐnglái, xiān kàn shǒujī.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-28T10:31:48.665362"
+    },
+    {
+      "english": "I make coffee, and start my day.",
+      "chinese": "我煮咖啡, 然后开始一天。",
+      "transliteration": "Wǒ zhǔ kāfēi, ránhòu kāishǐ yì tiān.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-28T10:31:48.665380"
+    },
+    {
+      "english": "I take a quick shower, then get dressed.",
+      "chinese": "我快速洗个澡, 就穿衣服。",
+      "transliteration": "Wǒ kuàisù xǐ ge zǎo, jiù chuān yīfu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-28T10:31:48.665382"
     }
   ],
-  "last_updated": "2026-12-28T01:57:07.210457"
+  "last_updated": "2026-12-28T10:31:48.665384"
 }
