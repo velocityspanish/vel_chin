@@ -31443,7 +31443,28 @@
       "transliteration": "Wǒ kuàisù xǐ ge zǎo, jiù chuān yīfu.",
       "category": "Daily Routine",
       "generated_at": "2026-12-28T10:31:48.665382"
+    },
+    {
+      "english": "Morning! How are you today?",
+      "chinese": "早上好！你今天怎么样？",
+      "transliteration": "Zǎoshang hǎo! Nǐ jīntiān zěnmeyàng?",
+      "category": "Greetings",
+      "generated_at": "2026-12-28T20:40:46.833883"
+    },
+    {
+      "english": "Nice to see you again, today.",
+      "chinese": "今天又见到你了，真好。",
+      "transliteration": "Jīntiān yòu jiàndào nǐ le, zhēn hǎo.",
+      "category": "Greetings",
+      "generated_at": "2026-12-28T20:40:46.833900"
+    },
+    {
+      "english": "Hey, welcome back! Long time.",
+      "chinese": "嘿，欢迎回来！好久不见。",
+      "transliteration": "Hēi, huānyíng huílái! Hǎojiǔ bùjiàn.",
+      "category": "Greetings",
+      "generated_at": "2026-12-28T20:40:46.833901"
     }
   ],
-  "last_updated": "2026-12-28T10:31:48.665384"
+  "last_updated": "2026-12-28T20:40:46.833903"
 }
