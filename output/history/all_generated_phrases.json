@@ -31401,7 +31401,28 @@
       "transliteration": "Wǔfàn hòu wǒ jiù bǎ wénjiàn fā nǐ",
       "category": "Work",
       "generated_at": "2026-12-27T16:51:37.687874"
+    },
+    {
+      "english": "Do you have this in my size?",
+      "chinese": "你们有我的码数吗？",
+      "transliteration": "Nǐ men yǒu wǒ de mǎ shù ma?",
+      "category": "Shopping",
+      "generated_at": "2026-12-28T01:57:07.210434"
+    },
+    {
+      "english": "Can I pay with WeChat Pay?",
+      "chinese": "我可以用微信支付吗？",
+      "transliteration": "Wǒ kě yǐ yòng Wēi xìn zhī fù ma?",
+      "category": "Shopping",
+      "generated_at": "2026-12-28T01:57:07.210452"
+    },
+    {
+      "english": "Is there a discount today?",
+      "chinese": "今天有优惠吗？",
+      "transliteration": "Jīn tiān yǒu yōu huì ma?",
+      "category": "Shopping",
+      "generated_at": "2026-12-28T01:57:07.210455"
     }
   ],
-  "last_updated": "2026-12-27T16:51:37.687876"
+  "last_updated": "2026-12-28T01:57:07.210457"
 }
