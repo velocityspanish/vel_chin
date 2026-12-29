@@ -31464,7 +31464,28 @@
       "transliteration": "Hēi, huānyíng huílái! Hǎojiǔ bùjiàn.",
       "category": "Greetings",
       "generated_at": "2026-12-28T20:40:46.833901"
+    },
+    {
+      "english": "You’re doing your best, keep going.",
+      "chinese": "你已经很棒了,继续努力吧。",
+      "transliteration": "Nǐ yǐjīng hěn bàng le, jìxù nǔlì ba",
+      "category": "Kindness",
+      "generated_at": "2026-12-29T04:08:17.402069"
+    },
+    {
+      "english": "No worries, I’ve got you covered.",
+      "chinese": "没关系,我会帮你的。",
+      "transliteration": "Méi guānxi, wǒ huì bāng nǐ de",
+      "category": "Kindness",
+      "generated_at": "2026-12-29T04:08:17.402083"
+    },
+    {
+      "english": "That’s okay, we can start again.",
+      "chinese": "没问题,我们再来一次。",
+      "transliteration": "Méi wèntí, wǒmen zài lái yí cì",
+      "category": "Kindness",
+      "generated_at": "2026-12-29T04:08:17.402085"
     }
   ],
-  "last_updated": "2026-12-28T20:40:46.833903"
+  "last_updated": "2026-12-29T04:08:17.402087"
 }
