@@ -31485,7 +31485,28 @@
       "transliteration": "Méi wèntí, wǒmen zài lái yí cì",
       "category": "Kindness",
       "generated_at": "2026-12-29T04:08:17.402085"
+    },
+    {
+      "english": "Where can I buy a SIM card?",
+      "chinese": "我去哪儿买手机电话卡？",
+      "transliteration": "Wǒ qù nǎr mǎi shǒujī diànhuà kǎ",
+      "category": "Culture",
+      "generated_at": "2026-12-29T10:11:36.725866"
+    },
+    {
+      "english": "Do you have vegetarian options today?",
+      "chinese": "今天有素菜吗？",
+      "transliteration": "Jīntiān yǒu sù cài ma",
+      "category": "Culture",
+      "generated_at": "2026-12-29T10:11:36.725879"
+    },
+    {
+      "english": "Can I get it to go, please?",
+      "chinese": "可以帮我打包吗？",
+      "transliteration": "Kěyǐ bāng wǒ dǎ bāo ma",
+      "category": "Culture",
+      "generated_at": "2026-12-29T10:11:36.725881"
     }
   ],
-  "last_updated": "2026-12-29T04:08:17.402087"
+  "last_updated": "2026-12-29T10:11:36.725884"
 }
