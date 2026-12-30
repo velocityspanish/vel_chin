@@ -31569,7 +31569,28 @@
       "transliteration": "èr yuè èr kuài lè， zhù nǐ hǎo yùn",
       "category": "Holidays",
       "generated_at": "2026-12-30T10:03:05.471870"
+    },
+    {
+      "english": "Thanks for sharing, I forgive you.",
+      "chinese": "谢谢你告诉我，我原谅你。",
+      "transliteration": "Xièxie nǐ gàosu wǒ, wǒ yuánliàng nǐ.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-30T17:31:17.979894"
+    },
+    {
+      "english": "I understand, we can move on.",
+      "chinese": "我懂了，我们就往前走。",
+      "transliteration": "Wǒ dǒng le, wǒmen jiù wǎng qián zǒu.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-30T17:31:17.979913"
+    },
+    {
+      "english": "Let’s reset, no more blame.",
+      "chinese": "我们重新开始，别再责怪。",
+      "transliteration": "Wǒmen chóngxīn kāishǐ, bié zài zéguài.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-30T17:31:17.979916"
     }
   ],
-  "last_updated": "2026-12-30T10:03:05.471876"
+  "last_updated": "2026-12-30T17:31:17.979917"
 }
