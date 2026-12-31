@@ -31632,7 +31632,28 @@
       "transliteration": "Bǎ qiú zhuǎn gěi wǒ, bài tuō.",
       "category": "Sports",
       "generated_at": "2026-12-31T09:57:05.090147"
+    },
+    {
+      "english": "Take a breath, then try again.",
+      "chinese": "先深呼吸，再试一次。",
+      "transliteration": "Xiān shēn hū xī, zài shì yí cì",
+      "category": "Patience",
+      "generated_at": "2026-12-31T17:45:41.323951"
+    },
+    {
+      "english": "Breathe, listen, and respond when ready.",
+      "chinese": "先呼吸，听一听，再说也行。",
+      "transliteration": "Xiān hū xī, tīng yì tīng, zài shuō yě xíng",
+      "category": "Patience",
+      "generated_at": "2026-12-31T17:45:41.323964"
+    },
+    {
+      "english": "No rush, you can repeat once.",
+      "chinese": "不着急，可以再重复一遍。",
+      "transliteration": "Bù zhe jí, kě yǐ zài chóngxù yí biàn",
+      "category": "Patience",
+      "generated_at": "2026-12-31T17:45:41.323965"
     }
   ],
-  "last_updated": "2026-12-31T09:57:05.090149"
+  "last_updated": "2026-12-31T17:45:41.323968"
 }
