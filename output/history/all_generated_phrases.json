@@ -31611,7 +31611,28 @@
       "transliteration": "Zhuānzhù yí gè cí, fàngsōng hūxī",
       "category": "Positive Life",
       "generated_at": "2026-12-31T02:09:21.756386"
+    },
+    {
+      "english": "Ready to warm up, let's go.",
+      "chinese": "准备热身吧，走吧！",
+      "transliteration": "Zhǔnbèi rèshēn ba, zǒu ba!",
+      "category": "Sports",
+      "generated_at": "2026-12-31T09:57:05.090128"
+    },
+    {
+      "english": "I’m tired, I need a break.",
+      "chinese": "我累了，先休息一下。",
+      "transliteration": "Wǒ lèi le, xiān xiūxi yíxià.",
+      "category": "Sports",
+      "generated_at": "2026-12-31T09:57:05.090145"
+    },
+    {
+      "english": "Pass it to me, please.",
+      "chinese": "把球传给我，拜托。",
+      "transliteration": "Bǎ qiú zhuǎn gěi wǒ, bài tuō.",
+      "category": "Sports",
+      "generated_at": "2026-12-31T09:57:05.090147"
     }
   ],
-  "last_updated": "2026-12-31T02:09:21.756388"
+  "last_updated": "2026-12-31T09:57:05.090149"
 }
