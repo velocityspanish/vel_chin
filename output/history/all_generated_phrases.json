@@ -31737,7 +31737,28 @@
       "transliteration": "Fáng fèi lǐ bāohán zǎocān ma",
       "category": "Travel",
       "generated_at": "2027-01-02T02:26:27.219793"
+    },
+    {
+      "english": "It’s still early, don’t rush.",
+      "chinese": "现在还早，别着急。",
+      "transliteration": "Xiànzài hái zǎo, bié zháojí",
+      "category": "Time",
+      "generated_at": "2027-01-02T09:43:29.190384"
+    },
+    {
+      "english": "I’ll call you after work.",
+      "chinese": "下班后我给你打电话。",
+      "transliteration": "Xiàbān hòu wǒ gěi nǐ dǎ diànhuà",
+      "category": "Time",
+      "generated_at": "2027-01-02T09:43:29.190400"
+    },
+    {
+      "english": "Meet me at seven sharp.",
+      "chinese": "七点整在那儿等我。",
+      "transliteration": "Qī diǎn zhěng zài nà'er děng wǒ",
+      "category": "Time",
+      "generated_at": "2027-01-02T09:43:29.190402"
     }
   ],
-  "last_updated": "2027-01-02T02:26:27.219794"
+  "last_updated": "2027-01-02T09:43:29.190404"
 }
