@@ -31716,7 +31716,28 @@
       "transliteration": "Lǐmào qiúzhù jiù hǎo, bié yǒu yā lì",
       "category": "Wisdom",
       "generated_at": "2027-01-01T17:59:34.285140"
+    },
+    {
+      "english": "I need a taxi to the hotel, please.",
+      "chinese": "我想打车去酒店。",
+      "transliteration": "Wǒ xiǎng dǎ chē qù jiǔdiàn",
+      "category": "Travel",
+      "generated_at": "2027-01-02T02:26:27.219776"
+    },
+    {
+      "english": "Can I get a window seat, please?",
+      "chinese": "我想要靠窗的位置。",
+      "transliteration": "Wǒ xiǎng yào kào chuāng de wèizhi",
+      "category": "Travel",
+      "generated_at": "2027-01-02T02:26:27.219791"
+    },
+    {
+      "english": "Is breakfast included in the room rate?",
+      "chinese": "房费里包含早餐吗？",
+      "transliteration": "Fáng fèi lǐ bāohán zǎocān ma",
+      "category": "Travel",
+      "generated_at": "2027-01-02T02:26:27.219793"
     }
   ],
-  "last_updated": "2027-01-01T17:59:34.285142"
+  "last_updated": "2027-01-02T02:26:27.219794"
 }
