@@ -31758,7 +31758,28 @@
       "transliteration": "Qī diǎn zhěng zài nà'er děng wǒ",
       "category": "Time",
       "generated_at": "2027-01-02T09:43:29.190402"
+    },
+    {
+      "english": "Try saying it in one breath, then stop.",
+      "chinese": "一口气说完, 然后停一下。",
+      "transliteration": "Yí kǒu qì shuō wán, rán hòu tíng yíxià",
+      "category": "Growth",
+      "generated_at": "2027-01-02T16:50:04.176352"
+    },
+    {
+      "english": "Ask for one more example, please.",
+      "chinese": "请再给我一个例子。",
+      "transliteration": "Qǐng zài gěi wǒ yí gè lìzi",
+      "category": "Growth",
+      "generated_at": "2027-01-02T16:50:04.176373"
+    },
+    {
+      "english": "Slow down, focus on the rhythm.",
+      "chinese": "慢一点, 听节奏很重要。",
+      "transliteration": "Màn yìdiǎn, tīng jiézòu hěn zhòngyào",
+      "category": "Growth",
+      "generated_at": "2027-01-02T16:50:04.176375"
     }
   ],
-  "last_updated": "2027-01-02T09:43:29.190404"
+  "last_updated": "2027-01-02T16:50:04.176377"
 }
